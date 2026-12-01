@@ -1,0 +1,10 @@
+IQ-TREE 3.0.1 built May  5 2025
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Input data: 632 sequences with 5231 amino-acid sites
+Best-fit model according to BIC: JTT+R9
+Model of substitution: JTT+R9
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
+ModelFinder model table (column header and selected row)
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+JTT+R9          -353399.816  709353.632 +        1  710179.337 +        1  717733.763 +        1

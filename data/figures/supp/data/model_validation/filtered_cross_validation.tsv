@@ -1,0 +1,10 @@
+fold	model	train_genes	test_genes	log_predictive_density	mean_log_predictive_density	scope
+1	independent_times	8808	4418	-25741.024120113	-5.82639749210344	held-out gene blocks; frozen count effects and SE; not held-out cultures
+1	fixed_covariance	8808	4418	-25198.7483224151	-5.70365512051044	held-out gene blocks; frozen count effects and SE; not held-out cultures
+1	adaptive_covariance	8808	4418	-25018.0117897066	-5.66274599133242	held-out gene blocks; frozen count effects and SE; not held-out cultures
+2	independent_times	8806	4420	-26064.6062598206	-5.89696974204087	held-out gene blocks; frozen count effects and SE; not held-out cultures
+2	fixed_covariance	8806	4420	-25390.4664430922	-5.74444942151406	held-out gene blocks; frozen count effects and SE; not held-out cultures
+2	adaptive_covariance	8806	4420	-25219.7246769918	-5.70582006266782	held-out gene blocks; frozen count effects and SE; not held-out cultures
+3	independent_times	8838	4388	-25459.1843989866	-5.80200191408081	held-out gene blocks; frozen count effects and SE; not held-out cultures
+3	fixed_covariance	8838	4388	-24827.5429064898	-5.658054445417	held-out gene blocks; frozen count effects and SE; not held-out cultures
+3	adaptive_covariance	8838	4388	-24657.3639496891	-5.61927163848886	held-out gene blocks; frozen count effects and SE; not held-out cultures

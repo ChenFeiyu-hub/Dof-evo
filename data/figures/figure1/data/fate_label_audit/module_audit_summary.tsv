@@ -1,0 +1,10 @@
+module	n_core	conserved_high	conserved_low	nonconserved_high	nonconserved_low	original_unassigned	dof_not_standardizable	dof_count_filter_failed	dof_expression_support_failed	dof_TIME_q01_detected	dof_TIME_q01_not_detected	dof_TIME_q01_unevaluable	dof_TIME_q05_not_detected	expression_TIME_screen_fail_q01	paired_gene_curve_conserved	inherited_paired_exact_agreement	full_mutant_Mfuzz_entry_not_recomputed
+M01	280	280	0	0	0	0	0	0	8	254	26	0	16	32	154	0.55	True
+M02	371	229	0	142	0	0	0	0	10	354	17	0	12	23	192	0.5175202156334232	True
+M03	236	102	67	53	14	81	0	0	9	219	17	0	14	23	129	0.4745762711864407	True
+M04	270	181	0	89	0	0	0	0	2	253	17	0	11	18	191	0.5370370370370371	True
+M05	195	195	0	0	0	0	0	0	0	170	25	0	12	25	94	0.48205128205128206	True
+M06	252	196	56	0	0	56	0	0	6	232	20	0	12	22	161	0.6388888888888888	True
+M07	224	89	104	11	20	124	0	0	41	197	27	0	18	58	171	0.8303571428571429	True
+M08	179	102	28	37	12	40	0	0	1	142	37	0	21	38	69	0.49162011173184356	True
+M09	227	30	55	58	84	139	0	1	33	172	55	0	36	72	82	0.5154185022026432	True

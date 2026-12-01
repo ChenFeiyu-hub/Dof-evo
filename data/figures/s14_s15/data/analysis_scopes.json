@@ -1,0 +1,40 @@
+{
+  "network": {
+    "screened_pairs": 521664,
+    "candidate_pairs": 50708,
+    "eligible_anchors": 39,
+    "registered_anchors": 46,
+    "eligible_genes": 13396,
+    "samples": {
+      "dof": 30,
+      "psr1": 30
+    },
+    "shared_pairs": 917,
+    "display_nodes": 355,
+    "thresholds": {
+      "seed": 20261030,
+      "min_mean_normalized_count": 10,
+      "minimum_detected_fraction": 0.5,
+      "detection_count": 10,
+      "candidate_min_r": 0.6,
+      "edge_min_r": 0.7,
+      "bootstrap_repeats": 1000,
+      "bootstrap_min_frequency": 0.8,
+      "loto_min_r": 0.6,
+      "loto_min_fraction": 0.8,
+      "workers": 4,
+      "display_neighbors_per_anchor_layer": 3,
+      "display_neighbors_per_focal_layer": 12,
+      "display_edge_budget": 1500,
+      "positive_associations_only": true
+    }
+  },
+  "prior": {
+    "registered": 45,
+    "figure3": 21,
+    "additional": 24,
+    "genes_with_records": 44,
+    "cells": 270,
+    "contrast_family_q": 0.05
+  }
+}

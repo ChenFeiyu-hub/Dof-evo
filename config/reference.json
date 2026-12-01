@@ -1,0 +1,43 @@
+{
+  "hours": [
+    0,
+    3,
+    6,
+    12,
+    24
+  ],
+  "C": 9,
+  "m": 2,
+  "core_threshold": 0.4,
+  "direct_DEG_gate": "B0 or G3/G6/G12/G24 q_family<0.05",
+  "reference": {
+    "min_count": 10,
+    "min_samples": 3,
+    "mean_min": 100,
+    "repeat_min": 20,
+    "repeat_n": 2,
+    "alpha": 0.01,
+    "amplitude": 1,
+    "ashr": {
+      "mixcompdist": "normal",
+      "method": "shrink"
+    }
+  },
+  "mfuzz": {
+    "control": "WT"
+  },
+  "statistics": {
+    "fit_type": "local",
+    "alpha": 0.05,
+    "windows": {
+      "early": [
+        3,
+        6
+      ],
+      "late": [
+        12,
+        24
+      ]
+    }
+  }
+}

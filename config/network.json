@@ -1,0 +1,17 @@
+{
+  "seed": 20261030,
+  "min_mean_normalized_count": 10,
+  "minimum_detected_fraction": 0.5,
+  "detection_count": 10,
+  "candidate_min_r": 0.6,
+  "edge_min_r": 0.7,
+  "bootstrap_repeats": 1000,
+  "bootstrap_min_frequency": 0.8,
+  "loto_min_r": 0.6,
+  "loto_min_fraction": 0.8,
+  "workers": 6,
+  "display_neighbors_per_anchor_layer": 3,
+  "display_neighbors_per_focal_layer": 12,
+  "display_edge_budget": 1500,
+  "positive_associations_only": true
+}

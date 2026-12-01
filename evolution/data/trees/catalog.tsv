@@ -1,0 +1,7 @@
+id	figure	tree_file	report_excerpt	archive_report	correspondence_model	S3_total	file_tag_count
+dof_632_full	Fig. 1B / S2	dof_632_full.nwk	dof_632_full.report.txt	full_length_native.iqtree			632
+dof_632_domain	Fig. S3	dof_632_domain.nwk	dof_632_domain.report.txt	domain_native.iqtree			632
+dof_5sp	Fig. 2A/2C–E / S8	dof_5sp.nwk					
+gi	Fig. S4	gi.nwk			Q.MAMMAL+G4	36	36
+fkf1	Fig. S5	fkf1.nwk			Q.PLANT+I+R5	65	97
+tpl	Fig. S6	tpl.nwk			Q.PLANT+R6	145	145

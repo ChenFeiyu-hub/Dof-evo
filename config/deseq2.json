@@ -1,0 +1,27 @@
+{
+  "hours": [
+    0,
+    3,
+    6,
+    12,
+    24
+  ],
+  "windows": {
+    "early": [
+      3,
+      6
+    ],
+    "late": [
+      12,
+      24
+    ]
+  },
+  "min_count": 10,
+  "min_samples": 3,
+  "subset_min_samples": 2,
+  "alpha": 0.05,
+  "equivalence_margin": 0.5849625007211562,
+  "fit_type": "local",
+  "seed": 20261107,
+  "model_workers": 1
+}

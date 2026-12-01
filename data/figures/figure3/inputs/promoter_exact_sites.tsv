@@ -1,0 +1,302 @@
+gene	sequence_id	sequence_rule	chrom	gene_strand	motif_id	start1	stop1	strand_relative_to_gene	word_gene_orientation	matched_sequence	genomic_start0	genomic_end0	genomic_start1	genomic_end1	relative_start	relative_end	motif_genomic_strand	region_zone	primary_transcript_feature	own_primary_CDS_overlap	any_annotated_CDS_overlap	neighbor_gene_overlap
+Cre07.g325950	seq0001	raw	chromosome_07	-	WAAAG	16	20	+	AAAAG	AAAAG	2064775	2064780	2064776	2064780	-1485	-1480	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	raw	chromosome_07	-	WAAAG	21	25	+	AAAAG	AAAAG	2064770	2064775	2064771	2064775	-1480	-1475	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	raw	chromosome_07	-	WAAAG	28	32	+	AAAAG	AAAAG	2064763	2064768	2064764	2064768	-1473	-1468	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	raw	chromosome_07	-	WAAAG	1427	1431	+	AAAAG	AAAAG	2063364	2063369	2063365	2063369	-74	-69	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	raw	chromosome_07	-	WAAAG	1432	1436	+	AAAAG	AAAAG	2063359	2063364	2063360	2063364	-69	-64	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	raw	chromosome_07	-	WAAAG	1441	1445	+	AAAAG	AAAAG	2063350	2063355	2063351	2063355	-60	-55	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	raw	chromosome_07	-	WAAAG	1493	1497	-	CTTTT	AAAAG	2063298	2063303	2063299	2063303	-8	-3	+	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	CDS_masked	chromosome_07	-	WAAAG	16	20	+	AAAAG	AAAAG	2064775	2064780	2064776	2064780	-1485	-1480	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	CDS_masked	chromosome_07	-	WAAAG	21	25	+	AAAAG	AAAAG	2064770	2064775	2064771	2064775	-1480	-1475	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	CDS_masked	chromosome_07	-	WAAAG	28	32	+	AAAAG	AAAAG	2064763	2064768	2064764	2064768	-1473	-1468	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	CDS_masked	chromosome_07	-	WAAAG	1427	1431	+	AAAAG	AAAAG	2063364	2063369	2063365	2063369	-74	-69	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	CDS_masked	chromosome_07	-	WAAAG	1432	1436	+	AAAAG	AAAAG	2063359	2063364	2063360	2063364	-69	-64	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	CDS_masked	chromosome_07	-	WAAAG	1441	1445	+	AAAAG	AAAAG	2063350	2063355	2063351	2063355	-60	-55	-	upstream	none_or_unannotated	False	False	
+Cre07.g325950	seq0001	CDS_masked	chromosome_07	-	WAAAG	1493	1497	-	CTTTT	AAAAG	2063298	2063303	2063299	2063303	-8	-3	+	upstream	none_or_unannotated	False	False	
+Cre02.g144600	seq0002	raw	chromosome_02	-	WAAAG	1271	1275	+	TAAAG	TAAAG	8050594	8050599	8050595	8050599	-230	-225	-	upstream	none_or_unannotated	False	False	
+Cre02.g144600	seq0002	raw	chromosome_02	-	WAAAG	1573	1577	+	TAAAG	TAAAG	8050292	8050297	8050293	8050297	72	77	-	downstream	five_prime_UTR	False	False	
+Cre02.g144600	seq0002	raw	chromosome_02	-	WAAAG	1478	1482	-	CTTTT	AAAAG	8050387	8050392	8050388	8050392	-23	-18	+	upstream	none_or_unannotated	False	False	
+Cre02.g144600	seq0002	CDS_masked	chromosome_02	-	WAAAG	1271	1275	+	TAAAG	TAAAG	8050594	8050599	8050595	8050599	-230	-225	-	upstream	none_or_unannotated	False	False	
+Cre02.g144600	seq0002	CDS_masked	chromosome_02	-	WAAAG	1573	1577	+	TAAAG	TAAAG	8050292	8050297	8050293	8050297	72	77	-	downstream	five_prime_UTR	False	False	
+Cre02.g144600	seq0002	CDS_masked	chromosome_02	-	WAAAG	1478	1482	-	CTTTT	AAAAG	8050387	8050392	8050388	8050392	-23	-18	+	upstream	none_or_unannotated	False	False	
+Cre16.g663600	seq0003	raw	chromosome_16	+	WAAAG	69	73	+	AAAAG	AAAAG	2970094	2970099	2970095	2970099	-1432	-1427	+	upstream	none_or_unannotated	False	False	
+Cre16.g663600	seq0003	raw	chromosome_16	+	WAAAG	1474	1478	+	AAAAG	AAAAG	2971499	2971504	2971500	2971504	-27	-22	+	upstream	none_or_unannotated	False	False	Cre16.g801922
+Cre16.g663600	seq0003	raw	chromosome_16	+	WAAAG	1029	1033	-	CTTTA	TAAAG	2971054	2971059	2971055	2971059	-472	-467	-	upstream	none_or_unannotated	False	False	
+Cre16.g663600	seq0003	raw	chromosome_16	+	WAAAG	1279	1283	-	CTTTT	AAAAG	2971304	2971309	2971305	2971309	-222	-217	-	upstream	none_or_unannotated	False	True	Cre16.g801922
+Cre16.g663600	seq0003	CDS_masked	chromosome_16	+	WAAAG	69	73	+	AAAAG	AAAAG	2970094	2970099	2970095	2970099	-1432	-1427	+	upstream	none_or_unannotated	False	False	
+Cre16.g663600	seq0003	CDS_masked	chromosome_16	+	WAAAG	1474	1478	+	AAAAG	AAAAG	2971499	2971504	2971500	2971504	-27	-22	+	upstream	none_or_unannotated	False	False	Cre16.g801922
+Cre16.g663600	seq0003	CDS_masked	chromosome_16	+	WAAAG	1029	1033	-	CTTTA	TAAAG	2971054	2971059	2971055	2971059	-472	-467	-	upstream	none_or_unannotated	False	False	
+Cre03.g185500	seq0004	raw	chromosome_03	+	WAAAG	296	300	+	TAAAG	TAAAG	5577641	5577646	5577642	5577646	-1205	-1200	+	upstream	none_or_unannotated	False	False	Cre03.g185450
+Cre03.g185500	seq0004	raw	chromosome_03	+	WAAAG	888	892	-	CTTTT	AAAAG	5578233	5578238	5578234	5578238	-613	-608	-	upstream	none_or_unannotated	False	False	
+Cre03.g185500	seq0004	raw	chromosome_03	+	WAAAG	1471	1475	-	CTTTT	AAAAG	5578816	5578821	5578817	5578821	-30	-25	-	upstream	none_or_unannotated	False	False	
+Cre03.g185500	seq0004	raw	chromosome_03	+	WAAAG	1539	1543	-	CTTTT	AAAAG	5578884	5578889	5578885	5578889	38	43	-	downstream	five_prime_UTR	False	False	
+Cre03.g185500	seq0004	CDS_masked	chromosome_03	+	WAAAG	296	300	+	TAAAG	TAAAG	5577641	5577646	5577642	5577646	-1205	-1200	+	upstream	none_or_unannotated	False	False	Cre03.g185450
+Cre03.g185500	seq0004	CDS_masked	chromosome_03	+	WAAAG	888	892	-	CTTTT	AAAAG	5578233	5578238	5578234	5578238	-613	-608	-	upstream	none_or_unannotated	False	False	
+Cre03.g185500	seq0004	CDS_masked	chromosome_03	+	WAAAG	1471	1475	-	CTTTT	AAAAG	5578816	5578821	5578817	5578821	-30	-25	-	upstream	none_or_unannotated	False	False	
+Cre03.g185500	seq0004	CDS_masked	chromosome_03	+	WAAAG	1539	1543	-	CTTTT	AAAAG	5578884	5578889	5578885	5578889	38	43	-	downstream	five_prime_UTR	False	False	
+Cre16.g648300	seq0005	raw	chromosome_16	-	WAAAG	431	435	+	AAAAG	AAAAG	920143	920148	920144	920148	-1070	-1065	-	upstream	none_or_unannotated	False	False	Cre16.g648350
+Cre16.g648300	seq0005	raw	chromosome_16	-	WAAAG	1658	1662	+	AAAAG	AAAAG	918916	918921	918917	918921	157	162	-	downstream	five_prime_UTR	False	False	
+Cre16.g648300	seq0005	raw	chromosome_16	-	WAAAG	182	186	-	CTTTT	AAAAG	920392	920397	920393	920397	-1319	-1314	+	upstream	none_or_unannotated	False	False	Cre16.g648350
+Cre16.g648300	seq0005	raw	chromosome_16	-	WAAAG	512	516	-	CTTTA	TAAAG	920062	920067	920063	920067	-989	-984	+	upstream	none_or_unannotated	False	False	Cre16.g648350
+Cre16.g648300	seq0005	raw	chromosome_16	-	WAAAG	707	711	-	CTTTT	AAAAG	919867	919872	919868	919872	-794	-789	+	upstream	none_or_unannotated	False	False	
+Cre16.g648300	seq0005	raw	chromosome_16	-	WAAAG	1455	1459	-	CTTTT	AAAAG	919119	919124	919120	919124	-46	-41	+	upstream	none_or_unannotated	False	False	
+Cre16.g648300	seq0005	raw	chromosome_16	-	WAAAG	1585	1589	-	CTTTT	AAAAG	918989	918994	918990	918994	84	89	+	downstream	five_prime_UTR	False	False	
+Cre16.g648300	seq0005	CDS_masked	chromosome_16	-	WAAAG	431	435	+	AAAAG	AAAAG	920143	920148	920144	920148	-1070	-1065	-	upstream	none_or_unannotated	False	False	Cre16.g648350
+Cre16.g648300	seq0005	CDS_masked	chromosome_16	-	WAAAG	1658	1662	+	AAAAG	AAAAG	918916	918921	918917	918921	157	162	-	downstream	five_prime_UTR	False	False	
+Cre16.g648300	seq0005	CDS_masked	chromosome_16	-	WAAAG	182	186	-	CTTTT	AAAAG	920392	920397	920393	920397	-1319	-1314	+	upstream	none_or_unannotated	False	False	Cre16.g648350
+Cre16.g648300	seq0005	CDS_masked	chromosome_16	-	WAAAG	512	516	-	CTTTA	TAAAG	920062	920067	920063	920067	-989	-984	+	upstream	none_or_unannotated	False	False	Cre16.g648350
+Cre16.g648300	seq0005	CDS_masked	chromosome_16	-	WAAAG	707	711	-	CTTTT	AAAAG	919867	919872	919868	919872	-794	-789	+	upstream	none_or_unannotated	False	False	
+Cre16.g648300	seq0005	CDS_masked	chromosome_16	-	WAAAG	1455	1459	-	CTTTT	AAAAG	919119	919124	919120	919124	-46	-41	+	upstream	none_or_unannotated	False	False	
+Cre16.g648300	seq0005	CDS_masked	chromosome_16	-	WAAAG	1585	1589	-	CTTTT	AAAAG	918989	918994	918990	918994	84	89	+	downstream	five_prime_UTR	False	False	
+Cre12.g491600	seq0006	raw	chromosome_12	-	WAAAG	1448	1452	+	AAAAG	AAAAG	1078269	1078274	1078270	1078274	-53	-48	-	upstream	none_or_unannotated	False	False	
+Cre12.g491600	seq0006	raw	chromosome_12	-	WAAAG	1561	1565	+	AAAAG	AAAAG	1078156	1078161	1078157	1078161	60	65	-	downstream	five_prime_UTR	False	False	
+Cre12.g491600	seq0006	raw	chromosome_12	-	WAAAG	1680	1684	+	TAAAG	TAAAG	1078037	1078042	1078038	1078042	179	184	-	downstream	five_prime_UTR	False	False	
+Cre12.g491600	seq0006	raw	chromosome_12	-	WAAAG	1611	1615	-	CTTTA	TAAAG	1078106	1078111	1078107	1078111	110	115	+	downstream	five_prime_UTR	False	False	
+Cre12.g491600	seq0006	CDS_masked	chromosome_12	-	WAAAG	1448	1452	+	AAAAG	AAAAG	1078269	1078274	1078270	1078274	-53	-48	-	upstream	none_or_unannotated	False	False	
+Cre12.g491600	seq0006	CDS_masked	chromosome_12	-	WAAAG	1561	1565	+	AAAAG	AAAAG	1078156	1078161	1078157	1078161	60	65	-	downstream	five_prime_UTR	False	False	
+Cre12.g491600	seq0006	CDS_masked	chromosome_12	-	WAAAG	1680	1684	+	TAAAG	TAAAG	1078037	1078042	1078038	1078042	179	184	-	downstream	five_prime_UTR	False	False	
+Cre12.g491600	seq0006	CDS_masked	chromosome_12	-	WAAAG	1611	1615	-	CTTTA	TAAAG	1078106	1078111	1078107	1078111	110	115	+	downstream	five_prime_UTR	False	False	
+Cre12.g510250	seq0007	raw	chromosome_12	-	WAAAG	126	130	+	TAAAG	TAAAG	2092285	2092290	2092286	2092290	-1375	-1370	-	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	raw	chromosome_12	-	WAAAG	903	907	+	TAAAG	TAAAG	2091508	2091513	2091509	2091513	-598	-593	-	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	raw	chromosome_12	-	WAAAG	1372	1376	+	AAAAG	AAAAG	2091039	2091044	2091040	2091044	-129	-124	-	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	raw	chromosome_12	-	WAAAG	454	458	-	CTTTT	AAAAG	2091957	2091962	2091958	2091962	-1047	-1042	+	upstream	none_or_unannotated	False	False	Cre12.g510252
+Cre12.g510250	seq0007	raw	chromosome_12	-	WAAAG	970	974	-	CTTTA	TAAAG	2091441	2091446	2091442	2091446	-531	-526	+	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	raw	chromosome_12	-	WAAAG	1446	1450	-	CTTTA	TAAAG	2090965	2090970	2090966	2090970	-55	-50	+	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	raw	chromosome_12	-	WAAAG	1558	1562	-	CTTTA	TAAAG	2090853	2090858	2090854	2090858	57	62	+	downstream	CDS	True	True	
+Cre12.g510250	seq0007	CDS_masked	chromosome_12	-	WAAAG	126	130	+	TAAAG	TAAAG	2092285	2092290	2092286	2092290	-1375	-1370	-	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	CDS_masked	chromosome_12	-	WAAAG	903	907	+	TAAAG	TAAAG	2091508	2091513	2091509	2091513	-598	-593	-	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	CDS_masked	chromosome_12	-	WAAAG	1372	1376	+	AAAAG	AAAAG	2091039	2091044	2091040	2091044	-129	-124	-	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	CDS_masked	chromosome_12	-	WAAAG	454	458	-	CTTTT	AAAAG	2091957	2091962	2091958	2091962	-1047	-1042	+	upstream	none_or_unannotated	False	False	Cre12.g510252
+Cre12.g510250	seq0007	CDS_masked	chromosome_12	-	WAAAG	970	974	-	CTTTA	TAAAG	2091441	2091446	2091442	2091446	-531	-526	+	upstream	none_or_unannotated	False	False	
+Cre12.g510250	seq0007	CDS_masked	chromosome_12	-	WAAAG	1446	1450	-	CTTTA	TAAAG	2090965	2090970	2090966	2090970	-55	-50	+	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	raw	chromosome_02	-	WAAAG	415	419	+	AAAAG	AAAAG	8032026	8032031	8032027	8032031	-1086	-1081	-	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	raw	chromosome_02	-	WAAAG	1395	1399	+	AAAAG	AAAAG	8031046	8031051	8031047	8031051	-106	-101	-	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	raw	chromosome_02	-	WAAAG	1406	1410	+	AAAAG	AAAAG	8031035	8031040	8031036	8031040	-95	-90	-	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	raw	chromosome_02	-	WAAAG	1423	1427	+	AAAAG	AAAAG	8031018	8031023	8031019	8031023	-78	-73	-	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	raw	chromosome_02	-	WAAAG	1504	1508	+	TAAAG	TAAAG	8030937	8030942	8030938	8030942	3	8	-	downstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	raw	chromosome_02	-	WAAAG	1570	1574	+	TAAAG	TAAAG	8030871	8030876	8030872	8030876	69	74	-	downstream	five_prime_UTR	False	False	
+Cre02.g144750	seq0008	CDS_masked	chromosome_02	-	WAAAG	415	419	+	AAAAG	AAAAG	8032026	8032031	8032027	8032031	-1086	-1081	-	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	CDS_masked	chromosome_02	-	WAAAG	1395	1399	+	AAAAG	AAAAG	8031046	8031051	8031047	8031051	-106	-101	-	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	CDS_masked	chromosome_02	-	WAAAG	1406	1410	+	AAAAG	AAAAG	8031035	8031040	8031036	8031040	-95	-90	-	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	CDS_masked	chromosome_02	-	WAAAG	1423	1427	+	AAAAG	AAAAG	8031018	8031023	8031019	8031023	-78	-73	-	upstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	CDS_masked	chromosome_02	-	WAAAG	1504	1508	+	TAAAG	TAAAG	8030937	8030942	8030938	8030942	3	8	-	downstream	none_or_unannotated	False	False	
+Cre02.g144750	seq0008	CDS_masked	chromosome_02	-	WAAAG	1570	1574	+	TAAAG	TAAAG	8030871	8030876	8030872	8030876	69	74	-	downstream	five_prime_UTR	False	False	
+Cre09.g402812	seq0009	raw	chromosome_09	-	WAAAG	840	844	+	AAAAG	AAAAG	4847626	4847631	4847627	4847631	-661	-656	-	upstream	none_or_unannotated	False	False	Cre09.g402849
+Cre09.g402812	seq0009	raw	chromosome_09	-	WAAAG	1630	1634	+	AAAAG	AAAAG	4846836	4846841	4846837	4846841	129	134	-	downstream	five_prime_UTR	False	False	
+Cre09.g402812	seq0009	raw	chromosome_09	-	WAAAG	1018	1022	-	CTTTT	AAAAG	4847448	4847453	4847449	4847453	-483	-478	+	upstream	none_or_unannotated	False	False	Cre09.g402849
+Cre09.g402812	seq0009	raw	chromosome_09	-	WAAAG	1132	1136	-	CTTTT	AAAAG	4847334	4847339	4847335	4847339	-369	-364	+	upstream	none_or_unannotated	False	False	Cre09.g402849
+Cre09.g402812	seq0009	raw	chromosome_09	-	WAAAG	1422	1426	-	CTTTA	TAAAG	4847044	4847049	4847045	4847049	-79	-74	+	upstream	none_or_unannotated	False	False	Cre09.g402849
+Cre09.g402812	seq0009	raw	chromosome_09	-	P1BS	1581	1588	both	GAATATTC	GAATATTC	4846882	4846890	4846883	4846890	80	88	both	downstream	five_prime_UTR	False	False	
+Cre09.g402812	seq0009	CDS_masked	chromosome_09	-	WAAAG	840	844	+	AAAAG	AAAAG	4847626	4847631	4847627	4847631	-661	-656	-	upstream	none_or_unannotated	False	False	Cre09.g402849
+Cre09.g402812	seq0009	CDS_masked	chromosome_09	-	WAAAG	1630	1634	+	AAAAG	AAAAG	4846836	4846841	4846837	4846841	129	134	-	downstream	five_prime_UTR	False	False	
+Cre09.g402812	seq0009	CDS_masked	chromosome_09	-	WAAAG	1018	1022	-	CTTTT	AAAAG	4847448	4847453	4847449	4847453	-483	-478	+	upstream	none_or_unannotated	False	False	Cre09.g402849
+Cre09.g402812	seq0009	CDS_masked	chromosome_09	-	WAAAG	1132	1136	-	CTTTT	AAAAG	4847334	4847339	4847335	4847339	-369	-364	+	upstream	none_or_unannotated	False	False	Cre09.g402849
+Cre09.g402812	seq0009	CDS_masked	chromosome_09	-	WAAAG	1422	1426	-	CTTTA	TAAAG	4847044	4847049	4847045	4847049	-79	-74	+	upstream	none_or_unannotated	False	False	Cre09.g402849
+Cre09.g402812	seq0009	CDS_masked	chromosome_09	-	P1BS	1581	1588	both	GAATATTC	GAATATTC	4846882	4846890	4846883	4846890	80	88	both	downstream	five_prime_UTR	False	False	
+Cre01.g052650	seq0010	raw	chromosome_01	-	WAAAG	663	667	+	AAAAG	AAAAG	7479155	7479160	7479156	7479160	-838	-833	-	upstream	none_or_unannotated	False	False	Cre01.g052750
+Cre01.g052650	seq0010	raw	chromosome_01	-	WAAAG	1406	1410	-	CTTTA	TAAAG	7478412	7478417	7478413	7478417	-95	-90	+	upstream	none_or_unannotated	False	False	Cre01.g052750
+Cre01.g052650	seq0010	raw	chromosome_01	-	WAAAG	1678	1682	-	CTTTT	AAAAG	7478140	7478145	7478141	7478145	177	182	+	downstream	five_prime_UTR	False	False	
+Cre01.g052650	seq0010	CDS_masked	chromosome_01	-	WAAAG	663	667	+	AAAAG	AAAAG	7479155	7479160	7479156	7479160	-838	-833	-	upstream	none_or_unannotated	False	False	Cre01.g052750
+Cre01.g052650	seq0010	CDS_masked	chromosome_01	-	WAAAG	1406	1410	-	CTTTA	TAAAG	7478412	7478417	7478413	7478417	-95	-90	+	upstream	none_or_unannotated	False	False	Cre01.g052750
+Cre01.g052650	seq0010	CDS_masked	chromosome_01	-	WAAAG	1678	1682	-	CTTTT	AAAAG	7478140	7478145	7478141	7478145	177	182	+	downstream	five_prime_UTR	False	False	
+Cre11.g468500	seq0011	raw	chromosome_11	+	WAAAG	42	46	+	AAAAG	AAAAG	1537617	1537622	1537618	1537622	-1459	-1454	+	upstream	none_or_unannotated	False	False	Cre11.g468600
+Cre11.g468500	seq0011	raw	chromosome_11	+	WAAAG	1321	1325	+	AAAAG	AAAAG	1538896	1538901	1538897	1538901	-180	-175	+	upstream	none_or_unannotated	False	False	
+Cre11.g468500	seq0011	raw	chromosome_11	+	WAAAG	1365	1369	+	AAAAG	AAAAG	1538940	1538945	1538941	1538945	-136	-131	+	upstream	none_or_unannotated	False	False	
+Cre11.g468500	seq0011	raw	chromosome_11	+	WAAAG	1370	1374	+	TAAAG	TAAAG	1538945	1538950	1538946	1538950	-131	-126	+	upstream	none_or_unannotated	False	False	
+Cre11.g468500	seq0011	CDS_masked	chromosome_11	+	WAAAG	42	46	+	AAAAG	AAAAG	1537617	1537622	1537618	1537622	-1459	-1454	+	upstream	none_or_unannotated	False	False	Cre11.g468600
+Cre11.g468500	seq0011	CDS_masked	chromosome_11	+	WAAAG	1321	1325	+	AAAAG	AAAAG	1538896	1538901	1538897	1538901	-180	-175	+	upstream	none_or_unannotated	False	False	
+Cre11.g468500	seq0011	CDS_masked	chromosome_11	+	WAAAG	1365	1369	+	AAAAG	AAAAG	1538940	1538945	1538941	1538945	-136	-131	+	upstream	none_or_unannotated	False	False	
+Cre11.g468500	seq0011	CDS_masked	chromosome_11	+	WAAAG	1370	1374	+	TAAAG	TAAAG	1538945	1538950	1538946	1538950	-131	-126	+	upstream	none_or_unannotated	False	False	
+Cre16.g676757	seq0012	raw	chromosome_16	-	WAAAG	1566	1570	+	AAAAG	AAAAG	7191237	7191242	7191238	7191242	65	70	-	downstream	five_prime_UTR	False	False	
+Cre16.g676757	seq0012	raw	chromosome_16	-	WAAAG	140	144	-	CTTTT	AAAAG	7192663	7192668	7192664	7192668	-1361	-1356	+	upstream	none_or_unannotated	False	False	Cre16.g676869
+Cre16.g676757	seq0012	raw	chromosome_16	-	WAAAG	1357	1361	-	CTTTA	TAAAG	7191446	7191451	7191447	7191451	-144	-139	+	upstream	none_or_unannotated	False	False	
+Cre16.g676757	seq0012	CDS_masked	chromosome_16	-	WAAAG	1566	1570	+	AAAAG	AAAAG	7191237	7191242	7191238	7191242	65	70	-	downstream	five_prime_UTR	False	False	
+Cre16.g676757	seq0012	CDS_masked	chromosome_16	-	WAAAG	140	144	-	CTTTT	AAAAG	7192663	7192668	7192664	7192668	-1361	-1356	+	upstream	none_or_unannotated	False	False	Cre16.g676869
+Cre16.g676757	seq0012	CDS_masked	chromosome_16	-	WAAAG	1357	1361	-	CTTTA	TAAAG	7191446	7191451	7191447	7191451	-144	-139	+	upstream	none_or_unannotated	False	False	
+Cre08.g359300	seq0013	raw	chromosome_08	-	WAAAG	271	275	+	TAAAG	TAAAG	506256	506261	506257	506261	-1230	-1225	-	upstream	none_or_unannotated	False	False	Cre08.g359350
+Cre08.g359300	seq0013	raw	chromosome_08	-	WAAAG	999	1003	+	AAAAG	AAAAG	505528	505533	505529	505533	-502	-497	-	upstream	none_or_unannotated	False	False	Cre08.g359350
+Cre08.g359300	seq0013	raw	chromosome_08	-	WAAAG	1350	1354	-	CTTTA	TAAAG	505177	505182	505178	505182	-151	-146	+	upstream	none_or_unannotated	False	False	
+Cre08.g359300	seq0013	CDS_masked	chromosome_08	-	WAAAG	271	275	+	TAAAG	TAAAG	506256	506261	506257	506261	-1230	-1225	-	upstream	none_or_unannotated	False	False	Cre08.g359350
+Cre08.g359300	seq0013	CDS_masked	chromosome_08	-	WAAAG	999	1003	+	AAAAG	AAAAG	505528	505533	505529	505533	-502	-497	-	upstream	none_or_unannotated	False	False	Cre08.g359350
+Cre08.g359300	seq0013	CDS_masked	chromosome_08	-	WAAAG	1350	1354	-	CTTTA	TAAAG	505177	505182	505178	505182	-151	-146	+	upstream	none_or_unannotated	False	False	
+Cre01.g005500	seq0014	raw	chromosome_01	+	WAAAG	1584	1588	+	AAAAG	AAAAG	953401	953406	953402	953406	83	88	+	downstream	five_prime_UTR	False	False	
+Cre01.g005500	seq0014	raw	chromosome_01	+	WAAAG	1311	1315	-	CTTTT	AAAAG	953128	953133	953129	953133	-190	-185	-	upstream	none_or_unannotated	False	False	
+Cre01.g005500	seq0014	raw	chromosome_01	+	WAAAG	1346	1350	-	CTTTA	TAAAG	953163	953168	953164	953168	-155	-150	-	upstream	none_or_unannotated	False	False	
+Cre01.g005500	seq0014	raw	chromosome_01	+	WAAAG	1632	1636	-	CTTTT	AAAAG	953449	953454	953450	953454	131	136	-	downstream	five_prime_UTR	False	False	
+Cre01.g005500	seq0014	CDS_masked	chromosome_01	+	WAAAG	1584	1588	+	AAAAG	AAAAG	953401	953406	953402	953406	83	88	+	downstream	five_prime_UTR	False	False	
+Cre01.g005500	seq0014	CDS_masked	chromosome_01	+	WAAAG	1311	1315	-	CTTTT	AAAAG	953128	953133	953129	953133	-190	-185	-	upstream	none_or_unannotated	False	False	
+Cre01.g005500	seq0014	CDS_masked	chromosome_01	+	WAAAG	1346	1350	-	CTTTA	TAAAG	953163	953168	953164	953168	-155	-150	-	upstream	none_or_unannotated	False	False	
+Cre01.g005500	seq0014	CDS_masked	chromosome_01	+	WAAAG	1632	1636	-	CTTTT	AAAAG	953449	953454	953450	953454	131	136	-	downstream	five_prime_UTR	False	False	
+Cre02.g111650	seq0015	raw	chromosome_02	-	WAAAG	1028	1032	+	AAAAG	AAAAG	5144031	5144036	5144032	5144036	-473	-468	-	upstream	none_or_unannotated	False	False	Cre02.g111700
+Cre02.g111650	seq0015	raw	chromosome_02	-	WAAAG	1336	1340	-	CTTTT	AAAAG	5143723	5143728	5143724	5143728	-165	-160	+	upstream	none_or_unannotated	False	False	Cre02.g111700
+Cre02.g111650	seq0015	raw	chromosome_02	-	P1BS	87	94	both	GCATATGC	GCATATGC	5144969	5144977	5144970	5144977	-1414	-1406	both	upstream	none_or_unannotated	False	False	Cre02.g111700
+Cre02.g111650	seq0015	CDS_masked	chromosome_02	-	WAAAG	1028	1032	+	AAAAG	AAAAG	5144031	5144036	5144032	5144036	-473	-468	-	upstream	none_or_unannotated	False	False	Cre02.g111700
+Cre02.g111650	seq0015	CDS_masked	chromosome_02	-	WAAAG	1336	1340	-	CTTTT	AAAAG	5143723	5143728	5143724	5143728	-165	-160	+	upstream	none_or_unannotated	False	False	Cre02.g111700
+Cre02.g111650	seq0015	CDS_masked	chromosome_02	-	P1BS	87	94	both	GCATATGC	GCATATGC	5144969	5144977	5144970	5144977	-1414	-1406	both	upstream	none_or_unannotated	False	False	Cre02.g111700
+Cre12.g500200	seq0016	raw	chromosome_12	+	WAAAG	244	248	+	AAAAG	AAAAG	3184402	3184407	3184403	3184407	-1257	-1252	+	upstream	none_or_unannotated	False	False	Cre12.g500250
+Cre12.g500200	seq0016	raw	chromosome_12	+	WAAAG	1331	1335	+	TAAAG	TAAAG	3185489	3185494	3185490	3185494	-170	-165	+	upstream	none_or_unannotated	False	False	
+Cre12.g500200	seq0016	raw	chromosome_12	+	WAAAG	1539	1543	-	CTTTT	AAAAG	3185697	3185702	3185698	3185702	38	43	-	downstream	five_prime_UTR	False	False	
+Cre12.g500200	seq0016	raw	chromosome_12	+	P1BS	455	462	both	GCATATTC	GCATATTC	3184613	3184621	3184614	3184621	-1046	-1038	both	upstream	none_or_unannotated	False	True	Cre12.g500250
+Cre12.g500200	seq0016	CDS_masked	chromosome_12	+	WAAAG	244	248	+	AAAAG	AAAAG	3184402	3184407	3184403	3184407	-1257	-1252	+	upstream	none_or_unannotated	False	False	Cre12.g500250
+Cre12.g500200	seq0016	CDS_masked	chromosome_12	+	WAAAG	1331	1335	+	TAAAG	TAAAG	3185489	3185494	3185490	3185494	-170	-165	+	upstream	none_or_unannotated	False	False	
+Cre12.g500200	seq0016	CDS_masked	chromosome_12	+	WAAAG	1539	1543	-	CTTTT	AAAAG	3185697	3185702	3185698	3185702	38	43	-	downstream	five_prime_UTR	False	False	
+Cre12.g495100	seq0017	raw	chromosome_12	-	WAAAG	1296	1300	+	AAAAG	AAAAG	426366	426371	426367	426371	-205	-200	-	upstream	none_or_unannotated	False	False	
+Cre12.g495100	seq0017	raw	chromosome_12	-	WAAAG	200	204	-	CTTTA	TAAAG	427462	427467	427463	427467	-1301	-1296	+	upstream	none_or_unannotated	False	False	Cre12.g495050
+Cre12.g495100	seq0017	CDS_masked	chromosome_12	-	WAAAG	1296	1300	+	AAAAG	AAAAG	426366	426371	426367	426371	-205	-200	-	upstream	none_or_unannotated	False	False	
+Cre12.g495100	seq0017	CDS_masked	chromosome_12	-	WAAAG	200	204	-	CTTTA	TAAAG	427462	427467	427463	427467	-1301	-1296	+	upstream	none_or_unannotated	False	False	Cre12.g495050
+Cre02.g144650	seq0018	raw	chromosome_02	-	WAAAG	584	588	+	TAAAG	TAAAG	8043739	8043744	8043740	8043744	-917	-912	-	upstream	none_or_unannotated	False	False	
+Cre02.g144650	seq0018	raw	chromosome_02	-	WAAAG	1289	1293	+	AAAAG	AAAAG	8043034	8043039	8043035	8043039	-212	-207	-	upstream	none_or_unannotated	False	False	
+Cre02.g144650	seq0018	raw	chromosome_02	-	WAAAG	1529	1533	+	AAAAG	AAAAG	8042794	8042799	8042795	8042799	28	33	-	downstream	five_prime_UTR	False	False	
+Cre02.g144650	seq0018	raw	chromosome_02	-	WAAAG	1671	1675	+	AAAAG	AAAAG	8042652	8042657	8042653	8042657	170	175	-	downstream	five_prime_UTR	False	False	
+Cre02.g144650	seq0018	raw	chromosome_02	-	WAAAG	57	61	-	CTTTT	AAAAG	8044266	8044271	8044267	8044271	-1444	-1439	+	upstream	none_or_unannotated	False	False	
+Cre02.g144650	seq0018	raw	chromosome_02	-	P1BS	1627	1634	both	GGATATGC	GGATATGC	8042693	8042701	8042694	8042701	126	134	both	downstream	five_prime_UTR	False	False	
+Cre02.g144650	seq0018	CDS_masked	chromosome_02	-	WAAAG	584	588	+	TAAAG	TAAAG	8043739	8043744	8043740	8043744	-917	-912	-	upstream	none_or_unannotated	False	False	
+Cre02.g144650	seq0018	CDS_masked	chromosome_02	-	WAAAG	1289	1293	+	AAAAG	AAAAG	8043034	8043039	8043035	8043039	-212	-207	-	upstream	none_or_unannotated	False	False	
+Cre02.g144650	seq0018	CDS_masked	chromosome_02	-	WAAAG	1529	1533	+	AAAAG	AAAAG	8042794	8042799	8042795	8042799	28	33	-	downstream	five_prime_UTR	False	False	
+Cre02.g144650	seq0018	CDS_masked	chromosome_02	-	WAAAG	1671	1675	+	AAAAG	AAAAG	8042652	8042657	8042653	8042657	170	175	-	downstream	five_prime_UTR	False	False	
+Cre02.g144650	seq0018	CDS_masked	chromosome_02	-	WAAAG	57	61	-	CTTTT	AAAAG	8044266	8044271	8044267	8044271	-1444	-1439	+	upstream	none_or_unannotated	False	False	
+Cre02.g144650	seq0018	CDS_masked	chromosome_02	-	P1BS	1627	1634	both	GGATATGC	GGATATGC	8042693	8042701	8042694	8042701	126	134	both	downstream	five_prime_UTR	False	False	
+Cre16.g686800	seq0019	raw	chromosome_16	-	WAAAG	146	150	+	AAAAG	AAAAG	4916620	4916625	4916621	4916625	-1355	-1350	-	upstream	none_or_unannotated	False	False	Cre16.g686750
+Cre16.g686800	seq0019	raw	chromosome_16	-	WAAAG	1269	1273	+	AAAAG	AAAAG	4915497	4915502	4915498	4915502	-232	-227	-	upstream	none_or_unannotated	False	False	
+Cre16.g686800	seq0019	raw	chromosome_16	-	WAAAG	869	873	-	CTTTA	TAAAG	4915897	4915902	4915898	4915902	-632	-627	+	upstream	none_or_unannotated	False	False	Cre16.g686750
+Cre16.g686800	seq0019	raw	chromosome_16	-	WAAAG	1551	1555	-	CTTTA	TAAAG	4915215	4915220	4915216	4915220	50	55	+	downstream	none_or_unannotated	False	False	
+Cre16.g686800	seq0019	raw	chromosome_16	-	P1BS	165	172	both	GCATATGC	GCATATGC	4916598	4916606	4916599	4916606	-1336	-1328	both	upstream	none_or_unannotated	False	False	Cre16.g686750
+Cre16.g686800	seq0019	CDS_masked	chromosome_16	-	WAAAG	146	150	+	AAAAG	AAAAG	4916620	4916625	4916621	4916625	-1355	-1350	-	upstream	none_or_unannotated	False	False	Cre16.g686750
+Cre16.g686800	seq0019	CDS_masked	chromosome_16	-	WAAAG	1269	1273	+	AAAAG	AAAAG	4915497	4915502	4915498	4915502	-232	-227	-	upstream	none_or_unannotated	False	False	
+Cre16.g686800	seq0019	CDS_masked	chromosome_16	-	WAAAG	869	873	-	CTTTA	TAAAG	4915897	4915902	4915898	4915902	-632	-627	+	upstream	none_or_unannotated	False	False	Cre16.g686750
+Cre16.g686800	seq0019	CDS_masked	chromosome_16	-	WAAAG	1551	1555	-	CTTTA	TAAAG	4915215	4915220	4915216	4915220	50	55	+	downstream	none_or_unannotated	False	False	
+Cre16.g686800	seq0019	CDS_masked	chromosome_16	-	P1BS	165	172	both	GCATATGC	GCATATGC	4916598	4916606	4916599	4916606	-1336	-1328	both	upstream	none_or_unannotated	False	False	Cre16.g686750
+Cre09.g402775	seq0020	raw	chromosome_09	-	WAAAG	737	741	-	CTTTT	AAAAG	4844902	4844907	4844903	4844907	-764	-759	+	upstream	none_or_unannotated	False	False	Cre09.g402812
+Cre09.g402775	seq0020	raw	chromosome_09	-	WAAAG	1002	1006	-	CTTTA	TAAAG	4844637	4844642	4844638	4844642	-499	-494	+	upstream	none_or_unannotated	False	False	Cre09.g402812
+Cre09.g402775	seq0020	raw	chromosome_09	-	WAAAG	1263	1267	-	CTTTA	TAAAG	4844376	4844381	4844377	4844381	-238	-233	+	upstream	none_or_unannotated	False	False	Cre09.g402812
+Cre09.g402775	seq0020	CDS_masked	chromosome_09	-	WAAAG	737	741	-	CTTTT	AAAAG	4844902	4844907	4844903	4844907	-764	-759	+	upstream	none_or_unannotated	False	False	Cre09.g402812
+Cre09.g402775	seq0020	CDS_masked	chromosome_09	-	WAAAG	1002	1006	-	CTTTA	TAAAG	4844637	4844642	4844638	4844642	-499	-494	+	upstream	none_or_unannotated	False	False	Cre09.g402812
+Cre09.g402775	seq0020	CDS_masked	chromosome_09	-	WAAAG	1263	1267	-	CTTTA	TAAAG	4844376	4844381	4844377	4844381	-238	-233	+	upstream	none_or_unannotated	False	False	Cre09.g402812
+Cre12.g493404	seq0021	raw	chromosome_12	-	WAAAG	1208	1212	+	AAAAG	AAAAG	853574	853579	853575	853579	-293	-288	-	upstream	none_or_unannotated	False	False	
+Cre12.g493404	seq0021	raw	chromosome_12	-	WAAAG	1248	1252	+	AAAAG	AAAAG	853534	853539	853535	853539	-253	-248	-	upstream	none_or_unannotated	False	False	
+Cre12.g493404	seq0021	raw	chromosome_12	-	WAAAG	1654	1658	-	CTTTT	AAAAG	853128	853133	853129	853133	153	158	+	downstream	five_prime_UTR	False	False	
+Cre12.g493404	seq0021	raw	chromosome_12	-	WAAAG	1690	1694	-	CTTTT	AAAAG	853092	853097	853093	853097	189	194	+	downstream	five_prime_UTR	False	False	
+Cre12.g493404	seq0021	CDS_masked	chromosome_12	-	WAAAG	1208	1212	+	AAAAG	AAAAG	853574	853579	853575	853579	-293	-288	-	upstream	none_or_unannotated	False	False	
+Cre12.g493404	seq0021	CDS_masked	chromosome_12	-	WAAAG	1248	1252	+	AAAAG	AAAAG	853534	853539	853535	853539	-253	-248	-	upstream	none_or_unannotated	False	False	
+Cre12.g493404	seq0021	CDS_masked	chromosome_12	-	WAAAG	1654	1658	-	CTTTT	AAAAG	853128	853133	853129	853133	153	158	+	downstream	five_prime_UTR	False	False	
+Cre12.g493404	seq0021	CDS_masked	chromosome_12	-	WAAAG	1690	1694	-	CTTTT	AAAAG	853092	853097	853093	853097	189	194	+	downstream	five_prime_UTR	False	False	
+Cre06.g251650	seq0022	raw	chromosome_06	-	WAAAG	247	251	-	CTTTA	TAAAG	415639	415644	415640	415644	-1254	-1249	+	upstream	none_or_unannotated	False	False	
+Cre06.g251650	seq0022	raw	chromosome_06	-	WAAAG	1226	1230	-	CTTTA	TAAAG	414660	414665	414661	414665	-275	-270	+	upstream	none_or_unannotated	False	False	
+Cre06.g251650	seq0022	CDS_masked	chromosome_06	-	WAAAG	247	251	-	CTTTA	TAAAG	415639	415644	415640	415644	-1254	-1249	+	upstream	none_or_unannotated	False	False	
+Cre06.g251650	seq0022	CDS_masked	chromosome_06	-	WAAAG	1226	1230	-	CTTTA	TAAAG	414660	414665	414661	414665	-275	-270	+	upstream	none_or_unannotated	False	False	
+Cre07.g345200	seq0023	raw	chromosome_07	+	WAAAG	1193	1197	+	TAAAG	TAAAG	4703193	4703198	4703194	4703198	-308	-303	+	upstream	none_or_unannotated	False	False	Cre07.g345150
+Cre07.g345200	seq0023	CDS_masked	chromosome_07	+	WAAAG	1193	1197	+	TAAAG	TAAAG	4703193	4703198	4703194	4703198	-308	-303	+	upstream	none_or_unannotated	False	False	Cre07.g345150
+Cre12.g515750	seq0024	raw	chromosome_12	-	WAAAG	1094	1098	+	TAAAG	TAAAG	3990963	3990968	3990964	3990968	-407	-402	-	upstream	none_or_unannotated	False	False	Cre12.g515850
+Cre12.g515750	seq0024	raw	chromosome_12	-	WAAAG	1173	1177	+	TAAAG	TAAAG	3990884	3990889	3990885	3990889	-328	-323	-	upstream	none_or_unannotated	False	False	Cre12.g515850
+Cre12.g515750	seq0024	raw	chromosome_12	-	WAAAG	1681	1685	+	AAAAG	AAAAG	3990376	3990381	3990377	3990381	180	185	-	downstream	five_prime_UTR	False	False	Cre12.g515850
+Cre12.g515750	seq0024	raw	chromosome_12	-	WAAAG	253	257	-	CTTTT	AAAAG	3991804	3991809	3991805	3991809	-1248	-1243	+	upstream	none_or_unannotated	False	False	Cre12.g515850
+Cre12.g515750	seq0024	raw	chromosome_12	-	WAAAG	1091	1095	-	CTTTA	TAAAG	3990966	3990971	3990967	3990971	-410	-405	+	upstream	none_or_unannotated	False	False	Cre12.g515850
+Cre12.g515750	seq0024	raw	chromosome_12	-	P1BS	1691	1698	both	GTATATGC	GTATATGC	3990363	3990371	3990364	3990371	190	198	both	downstream	CDS;five_prime_UTR	True	True	Cre12.g515850
+Cre12.g515750	seq0024	CDS_masked	chromosome_12	-	WAAAG	1094	1098	+	TAAAG	TAAAG	3990963	3990968	3990964	3990968	-407	-402	-	upstream	none_or_unannotated	False	False	Cre12.g515850
+Cre12.g515750	seq0024	CDS_masked	chromosome_12	-	WAAAG	1173	1177	+	TAAAG	TAAAG	3990884	3990889	3990885	3990889	-328	-323	-	upstream	none_or_unannotated	False	False	Cre12.g515850
+Cre12.g515750	seq0024	CDS_masked	chromosome_12	-	WAAAG	1681	1685	+	AAAAG	AAAAG	3990376	3990381	3990377	3990381	180	185	-	downstream	five_prime_UTR	False	False	Cre12.g515850
+Cre12.g515750	seq0024	CDS_masked	chromosome_12	-	WAAAG	253	257	-	CTTTT	AAAAG	3991804	3991809	3991805	3991809	-1248	-1243	+	upstream	none_or_unannotated	False	False	Cre12.g515850
+Cre12.g515750	seq0024	CDS_masked	chromosome_12	-	WAAAG	1091	1095	-	CTTTA	TAAAG	3990966	3990971	3990967	3990971	-410	-405	+	upstream	none_or_unannotated	False	False	Cre12.g515850
+Cre16.g672250	seq0025	raw	chromosome_16	+	WAAAG	562	566	+	TAAAG	TAAAG	6783486	6783491	6783487	6783491	-939	-934	+	upstream	none_or_unannotated	False	False	Cre16.g672300
+Cre16.g672250	seq0025	raw	chromosome_16	+	WAAAG	1117	1121	-	CTTTT	AAAAG	6784041	6784046	6784042	6784046	-384	-379	-	upstream	none_or_unannotated	False	False	
+Cre16.g672250	seq0025	raw	chromosome_16	+	P1BS	1427	1434	both	GCATATGC	GCATATGC	6784351	6784359	6784352	6784359	-74	-66	both	upstream	none_or_unannotated	False	False	
+Cre16.g672250	seq0025	CDS_masked	chromosome_16	+	WAAAG	562	566	+	TAAAG	TAAAG	6783486	6783491	6783487	6783491	-939	-934	+	upstream	none_or_unannotated	False	False	Cre16.g672300
+Cre16.g672250	seq0025	CDS_masked	chromosome_16	+	WAAAG	1117	1121	-	CTTTT	AAAAG	6784041	6784046	6784042	6784046	-384	-379	-	upstream	none_or_unannotated	False	False	
+Cre16.g672250	seq0025	CDS_masked	chromosome_16	+	P1BS	1427	1434	both	GCATATGC	GCATATGC	6784351	6784359	6784352	6784359	-74	-66	both	upstream	none_or_unannotated	False	False	
+Cre05.g239850	seq0026	raw	chromosome_05	+	WAAAG	1097	1101	+	AAAAG	AAAAG	2604376	2604381	2604377	2604381	-404	-399	+	upstream	none_or_unannotated	False	False	Cre05.g239800
+Cre05.g239850	seq0026	raw	chromosome_05	+	WAAAG	1577	1581	+	TAAAG	TAAAG	2604856	2604861	2604857	2604861	76	81	+	downstream	five_prime_UTR	False	False	Cre05.g239800
+Cre05.g239850	seq0026	raw	chromosome_05	+	WAAAG	1041	1045	-	CTTTT	AAAAG	2604320	2604325	2604321	2604325	-460	-455	-	upstream	none_or_unannotated	False	False	Cre05.g239800
+Cre05.g239850	seq0026	CDS_masked	chromosome_05	+	WAAAG	1097	1101	+	AAAAG	AAAAG	2604376	2604381	2604377	2604381	-404	-399	+	upstream	none_or_unannotated	False	False	Cre05.g239800
+Cre05.g239850	seq0026	CDS_masked	chromosome_05	+	WAAAG	1577	1581	+	TAAAG	TAAAG	2604856	2604861	2604857	2604861	76	81	+	downstream	five_prime_UTR	False	False	Cre05.g239800
+Cre05.g239850	seq0026	CDS_masked	chromosome_05	+	WAAAG	1041	1045	-	CTTTT	AAAAG	2604320	2604325	2604321	2604325	-460	-455	-	upstream	none_or_unannotated	False	False	Cre05.g239800
+Cre16.g686850	seq0027	raw	chromosome_16	-	WAAAG	747	751	+	TAAAG	TAAAG	4906074	4906079	4906075	4906079	-754	-749	-	upstream	none_or_unannotated	False	False	
+Cre16.g686850	seq0027	raw	chromosome_16	-	WAAAG	1083	1087	+	AAAAG	AAAAG	4905738	4905743	4905739	4905743	-418	-413	-	upstream	none_or_unannotated	False	False	
+Cre16.g686850	seq0027	raw	chromosome_16	-	WAAAG	1670	1674	+	AAAAG	AAAAG	4905151	4905156	4905152	4905156	169	174	-	downstream	five_prime_UTR	False	False	
+Cre16.g686850	seq0027	CDS_masked	chromosome_16	-	WAAAG	747	751	+	TAAAG	TAAAG	4906074	4906079	4906075	4906079	-754	-749	-	upstream	none_or_unannotated	False	False	
+Cre16.g686850	seq0027	CDS_masked	chromosome_16	-	WAAAG	1083	1087	+	AAAAG	AAAAG	4905738	4905743	4905739	4905743	-418	-413	-	upstream	none_or_unannotated	False	False	
+Cre16.g686850	seq0027	CDS_masked	chromosome_16	-	WAAAG	1670	1674	+	AAAAG	AAAAG	4905151	4905156	4905152	4905156	169	174	-	downstream	five_prime_UTR	False	False	
+Cre07.g325741	seq0028	raw	chromosome_07	-	WAAAG	1689	1693	+	AAAAG	AAAAG	1886929	1886934	1886930	1886934	188	193	-	downstream	five_prime_UTR	False	False	
+Cre07.g325741	seq0028	raw	chromosome_07	-	WAAAG	400	404	-	CTTTA	TAAAG	1888218	1888223	1888219	1888223	-1101	-1096	+	upstream	none_or_unannotated	False	False	
+Cre07.g325741	seq0028	raw	chromosome_07	-	WAAAG	576	580	-	CTTTA	TAAAG	1888042	1888047	1888043	1888047	-925	-920	+	upstream	none_or_unannotated	False	False	Cre07.g325742
+Cre07.g325741	seq0028	raw	chromosome_07	-	WAAAG	1007	1011	-	CTTTA	TAAAG	1887611	1887616	1887612	1887616	-494	-489	+	upstream	none_or_unannotated	False	False	Cre07.g325742
+Cre07.g325741	seq0028	CDS_masked	chromosome_07	-	WAAAG	1689	1693	+	AAAAG	AAAAG	1886929	1886934	1886930	1886934	188	193	-	downstream	five_prime_UTR	False	False	
+Cre07.g325741	seq0028	CDS_masked	chromosome_07	-	WAAAG	400	404	-	CTTTA	TAAAG	1888218	1888223	1888219	1888223	-1101	-1096	+	upstream	none_or_unannotated	False	False	
+Cre07.g325741	seq0028	CDS_masked	chromosome_07	-	WAAAG	576	580	-	CTTTA	TAAAG	1888042	1888047	1888043	1888047	-925	-920	+	upstream	none_or_unannotated	False	False	Cre07.g325742
+Cre07.g325741	seq0028	CDS_masked	chromosome_07	-	WAAAG	1007	1011	-	CTTTA	TAAAG	1887611	1887616	1887612	1887616	-494	-489	+	upstream	none_or_unannotated	False	False	Cre07.g325742
+Cre03.g172300	seq0029	raw	chromosome_03	+	WAAAG	1004	1008	+	AAAAG	AAAAG	4092085	4092090	4092086	4092090	-497	-492	+	upstream	none_or_unannotated	False	False	Cre03.g172250
+Cre03.g172300	seq0029	raw	chromosome_03	+	WAAAG	1590	1594	-	CTTTT	AAAAG	4092671	4092676	4092672	4092676	89	94	-	downstream	five_prime_UTR	False	False	Cre03.g172250
+Cre03.g172300	seq0029	raw	chromosome_03	+	P1BS	1539	1546	both	GTATATGC	GTATATGC	4092620	4092628	4092621	4092628	38	46	both	downstream	five_prime_UTR	False	False	Cre03.g172250
+Cre03.g172300	seq0029	CDS_masked	chromosome_03	+	WAAAG	1004	1008	+	AAAAG	AAAAG	4092085	4092090	4092086	4092090	-497	-492	+	upstream	none_or_unannotated	False	False	Cre03.g172250
+Cre03.g172300	seq0029	CDS_masked	chromosome_03	+	WAAAG	1590	1594	-	CTTTT	AAAAG	4092671	4092676	4092672	4092676	89	94	-	downstream	five_prime_UTR	False	False	Cre03.g172250
+Cre03.g172300	seq0029	CDS_masked	chromosome_03	+	P1BS	1539	1546	both	GTATATGC	GTATATGC	4092620	4092628	4092621	4092628	38	46	both	downstream	five_prime_UTR	False	False	Cre03.g172250
+Cre16.g686750	seq0030	raw	chromosome_16	-	WAAAG	1503	1507	+	TAAAG	TAAAG	4921391	4921396	4921392	4921396	2	7	-	downstream	five_prime_UTR	False	False	
+Cre16.g686750	seq0030	raw	chromosome_16	-	WAAAG	1620	1624	+	AAAAG	AAAAG	4921274	4921279	4921275	4921279	119	124	-	downstream	five_prime_UTR	False	False	
+Cre16.g686750	seq0030	raw	chromosome_16	-	WAAAG	958	962	-	CTTTA	TAAAG	4921936	4921941	4921937	4921941	-543	-538	+	upstream	none_or_unannotated	False	False	Cre16.g686700
+Cre16.g686750	seq0030	CDS_masked	chromosome_16	-	WAAAG	1503	1507	+	TAAAG	TAAAG	4921391	4921396	4921392	4921396	2	7	-	downstream	five_prime_UTR	False	False	
+Cre16.g686750	seq0030	CDS_masked	chromosome_16	-	WAAAG	1620	1624	+	AAAAG	AAAAG	4921274	4921279	4921275	4921279	119	124	-	downstream	five_prime_UTR	False	False	
+Cre16.g686750	seq0030	CDS_masked	chromosome_16	-	WAAAG	958	962	-	CTTTA	TAAAG	4921936	4921941	4921937	4921941	-543	-538	+	upstream	none_or_unannotated	False	False	Cre16.g686700
+Cre06.g278190	seq0031	raw	chromosome_06	+	WAAAG	49	53	+	TAAAG	TAAAG	3900084	3900089	3900085	3900089	-1452	-1447	+	upstream	none_or_unannotated	False	False	Cre06.g278189
+Cre06.g278190	seq0031	raw	chromosome_06	+	WAAAG	577	581	+	AAAAG	AAAAG	3900612	3900617	3900613	3900617	-924	-919	+	upstream	none_or_unannotated	False	False	
+Cre06.g278190	seq0031	raw	chromosome_06	+	WAAAG	153	157	-	CTTTT	AAAAG	3900188	3900193	3900189	3900193	-1348	-1343	-	upstream	none_or_unannotated	False	False	Cre06.g278189
+Cre06.g278190	seq0031	raw	chromosome_06	+	WAAAG	938	942	-	CTTTT	AAAAG	3900973	3900978	3900974	3900978	-563	-558	-	upstream	none_or_unannotated	False	False	
+Cre06.g278190	seq0031	CDS_masked	chromosome_06	+	WAAAG	49	53	+	TAAAG	TAAAG	3900084	3900089	3900085	3900089	-1452	-1447	+	upstream	none_or_unannotated	False	False	Cre06.g278189
+Cre06.g278190	seq0031	CDS_masked	chromosome_06	+	WAAAG	577	581	+	AAAAG	AAAAG	3900612	3900617	3900613	3900617	-924	-919	+	upstream	none_or_unannotated	False	False	
+Cre06.g278190	seq0031	CDS_masked	chromosome_06	+	WAAAG	153	157	-	CTTTT	AAAAG	3900188	3900193	3900189	3900193	-1348	-1343	-	upstream	none_or_unannotated	False	False	Cre06.g278189
+Cre06.g278190	seq0031	CDS_masked	chromosome_06	+	WAAAG	938	942	-	CTTTT	AAAAG	3900973	3900978	3900974	3900978	-563	-558	-	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	raw	chromosome_02	-	WAAAG	318	322	+	AAAAG	AAAAG	5501669	5501674	5501670	5501674	-1183	-1178	-	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	raw	chromosome_02	-	WAAAG	917	921	+	AAAAG	AAAAG	5501070	5501075	5501071	5501075	-584	-579	-	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	raw	chromosome_02	-	WAAAG	41	45	-	CTTTT	AAAAG	5501946	5501951	5501947	5501951	-1460	-1455	+	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	raw	chromosome_02	-	WAAAG	119	123	-	CTTTA	TAAAG	5501868	5501873	5501869	5501873	-1382	-1377	+	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	raw	chromosome_02	-	P1BS	1549	1556	both	GCATATAC	GCATATAC	5500435	5500443	5500436	5500443	48	56	both	downstream	five_prime_UTR	False	False	
+Cre02.g114500	seq0032	CDS_masked	chromosome_02	-	WAAAG	318	322	+	AAAAG	AAAAG	5501669	5501674	5501670	5501674	-1183	-1178	-	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	CDS_masked	chromosome_02	-	WAAAG	917	921	+	AAAAG	AAAAG	5501070	5501075	5501071	5501075	-584	-579	-	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	CDS_masked	chromosome_02	-	WAAAG	41	45	-	CTTTT	AAAAG	5501946	5501951	5501947	5501951	-1460	-1455	+	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	CDS_masked	chromosome_02	-	WAAAG	119	123	-	CTTTA	TAAAG	5501868	5501873	5501869	5501873	-1382	-1377	+	upstream	none_or_unannotated	False	False	
+Cre02.g114500	seq0032	CDS_masked	chromosome_02	-	P1BS	1549	1556	both	GCATATAC	GCATATAC	5500435	5500443	5500436	5500443	48	56	both	downstream	five_prime_UTR	False	False	
+Cre07.g325740	seq0033	raw	chromosome_07	-	WAAAG	518	522	-	CTTTA	TAAAG	1883016	1883021	1883017	1883021	-983	-978	+	upstream	none_or_unannotated	False	False	Cre07.g325741
+Cre07.g325740	seq0033	raw	chromosome_07	-	WAAAG	862	866	-	CTTTT	AAAAG	1882672	1882677	1882673	1882677	-639	-634	+	upstream	none_or_unannotated	False	False	Cre07.g325741
+Cre07.g325740	seq0033	raw	chromosome_07	-	WAAAG	1544	1548	-	CTTTT	AAAAG	1881990	1881995	1881991	1881995	43	48	+	downstream	five_prime_UTR	False	False	Cre07.g325741
+Cre07.g325740	seq0033	CDS_masked	chromosome_07	-	WAAAG	518	522	-	CTTTA	TAAAG	1883016	1883021	1883017	1883021	-983	-978	+	upstream	none_or_unannotated	False	False	Cre07.g325741
+Cre07.g325740	seq0033	CDS_masked	chromosome_07	-	WAAAG	862	866	-	CTTTT	AAAAG	1882672	1882677	1882673	1882677	-639	-634	+	upstream	none_or_unannotated	False	False	Cre07.g325741
+Cre07.g325740	seq0033	CDS_masked	chromosome_07	-	WAAAG	1544	1548	-	CTTTT	AAAAG	1881990	1881995	1881991	1881995	43	48	+	downstream	five_prime_UTR	False	False	Cre07.g325741
+Cre11.g476700	seq0034	raw	chromosome_11	-	WAAAG	110	114	+	TAAAG	TAAAG	3345661	3345666	3345662	3345666	-1391	-1386	-	upstream	none_or_unannotated	False	False	
+Cre11.g476700	seq0034	raw	chromosome_11	-	WAAAG	757	761	+	AAAAG	AAAAG	3345014	3345019	3345015	3345019	-744	-739	-	upstream	none_or_unannotated	False	False	
+Cre11.g476700	seq0034	raw	chromosome_11	-	WAAAG	762	766	+	AAAAG	AAAAG	3345009	3345014	3345010	3345014	-739	-734	-	upstream	none_or_unannotated	False	False	
+Cre11.g476700	seq0034	CDS_masked	chromosome_11	-	WAAAG	110	114	+	TAAAG	TAAAG	3345661	3345666	3345662	3345666	-1391	-1386	-	upstream	none_or_unannotated	False	False	
+Cre11.g476700	seq0034	CDS_masked	chromosome_11	-	WAAAG	757	761	+	AAAAG	AAAAG	3345014	3345019	3345015	3345019	-744	-739	-	upstream	none_or_unannotated	False	False	
+Cre11.g476700	seq0034	CDS_masked	chromosome_11	-	WAAAG	762	766	+	AAAAG	AAAAG	3345009	3345014	3345010	3345014	-739	-734	-	upstream	none_or_unannotated	False	False	
+Cre02.g075050	seq0035	raw	chromosome_02	-	WAAAG	538	542	+	AAAAG	AAAAG	315126	315131	315127	315131	-963	-958	-	upstream	none_or_unannotated	False	False	Cre02.g075100
+Cre02.g075050	seq0035	CDS_masked	chromosome_02	-	WAAAG	538	542	+	AAAAG	AAAAG	315126	315131	315127	315131	-963	-958	-	upstream	none_or_unannotated	False	False	Cre02.g075100
+Cre04.g216700	seq0036	raw	chromosome_04	+	WAAAG	1590	1594	+	TAAAG	TAAAG	116138	116143	116139	116143	89	94	+	downstream	five_prime_UTR	False	False	Cre04.g216650
+Cre04.g216700	seq0036	raw	chromosome_04	+	WAAAG	525	529	-	CTTTT	AAAAG	115073	115078	115074	115078	-976	-971	-	upstream	none_or_unannotated	False	False	Cre04.g216650
+Cre04.g216700	seq0036	CDS_masked	chromosome_04	+	WAAAG	1590	1594	+	TAAAG	TAAAG	116138	116143	116139	116143	89	94	+	downstream	five_prime_UTR	False	False	Cre04.g216650
+Cre04.g216700	seq0036	CDS_masked	chromosome_04	+	WAAAG	525	529	-	CTTTT	AAAAG	115073	115078	115074	115078	-976	-971	-	upstream	none_or_unannotated	False	False	Cre04.g216650
+Cre12.g489400	seq0037	raw	chromosome_12	+	WAAAG	246	250	+	AAAAG	AAAAG	1310540	1310545	1310541	1310545	-1255	-1250	+	upstream	none_or_unannotated	False	False	Cre12.g489450
+Cre12.g489400	seq0037	raw	chromosome_12	+	WAAAG	461	465	+	TAAAG	TAAAG	1310755	1310760	1310756	1310760	-1040	-1035	+	upstream	none_or_unannotated	False	False	Cre12.g489450
+Cre12.g489400	seq0037	raw	chromosome_12	+	WAAAG	1612	1616	+	AAAAG	AAAAG	1311906	1311911	1311907	1311911	111	116	+	downstream	intron	False	False	
+Cre12.g489400	seq0037	raw	chromosome_12	+	WAAAG	236	240	-	CTTTT	AAAAG	1310530	1310535	1310531	1310535	-1265	-1260	-	upstream	none_or_unannotated	False	False	Cre12.g489450
+Cre12.g489400	seq0037	raw	chromosome_12	+	WAAAG	374	378	-	CTTTT	AAAAG	1310668	1310673	1310669	1310673	-1127	-1122	-	upstream	none_or_unannotated	False	False	Cre12.g489450
+Cre12.g489400	seq0037	CDS_masked	chromosome_12	+	WAAAG	246	250	+	AAAAG	AAAAG	1310540	1310545	1310541	1310545	-1255	-1250	+	upstream	none_or_unannotated	False	False	Cre12.g489450
+Cre12.g489400	seq0037	CDS_masked	chromosome_12	+	WAAAG	461	465	+	TAAAG	TAAAG	1310755	1310760	1310756	1310760	-1040	-1035	+	upstream	none_or_unannotated	False	False	Cre12.g489450
+Cre12.g489400	seq0037	CDS_masked	chromosome_12	+	WAAAG	1612	1616	+	AAAAG	AAAAG	1311906	1311911	1311907	1311911	111	116	+	downstream	intron	False	False	
+Cre12.g489400	seq0037	CDS_masked	chromosome_12	+	WAAAG	236	240	-	CTTTT	AAAAG	1310530	1310535	1310531	1310535	-1265	-1260	-	upstream	none_or_unannotated	False	False	Cre12.g489450
+Cre12.g489400	seq0037	CDS_masked	chromosome_12	+	WAAAG	374	378	-	CTTTT	AAAAG	1310668	1310673	1310669	1310673	-1127	-1122	-	upstream	none_or_unannotated	False	False	Cre12.g489450
+Cre03.g146207	seq0038	raw	chromosome_03	+	WAAAG	458	462	-	CTTTA	TAAAG	789590	789595	789591	789595	-1043	-1038	-	upstream	none_or_unannotated	False	False	Cre03.g146187
+Cre03.g146207	seq0038	raw	chromosome_03	+	WAAAG	1670	1674	-	CTTTA	TAAAG	790802	790807	790803	790807	169	174	-	downstream	five_prime_UTR	False	False	
+Cre03.g146207	seq0038	CDS_masked	chromosome_03	+	WAAAG	458	462	-	CTTTA	TAAAG	789590	789595	789591	789595	-1043	-1038	-	upstream	none_or_unannotated	False	False	Cre03.g146187
+Cre03.g146207	seq0038	CDS_masked	chromosome_03	+	WAAAG	1670	1674	-	CTTTA	TAAAG	790802	790807	790803	790807	169	174	-	downstream	five_prime_UTR	False	False	
+Cre16.g675300	seq0039	raw	chromosome_16	-	WAAAG	154	158	+	TAAAG	TAAAG	6412246	6412251	6412247	6412251	-1347	-1342	-	upstream	none_or_unannotated	False	False	Cre16.g675250
+Cre16.g675300	seq0039	raw	chromosome_16	-	WAAAG	1268	1272	-	CTTTA	TAAAG	6411132	6411137	6411133	6411137	-233	-228	+	upstream	none_or_unannotated	False	True	Cre16.g675250
+Cre16.g675300	seq0039	raw	chromosome_16	-	P1BS	1493	1500	both	GCATATGC	GCATATGC	6410904	6410912	6410905	6410912	-8	0	both	upstream	none_or_unannotated	False	False	Cre16.g675250
+Cre16.g675300	seq0039	CDS_masked	chromosome_16	-	WAAAG	154	158	+	TAAAG	TAAAG	6412246	6412251	6412247	6412251	-1347	-1342	-	upstream	none_or_unannotated	False	False	Cre16.g675250
+Cre16.g675300	seq0039	CDS_masked	chromosome_16	-	P1BS	1493	1500	both	GCATATGC	GCATATGC	6410904	6410912	6410905	6410912	-8	0	both	upstream	none_or_unannotated	False	False	Cre16.g675250
+Cre03.g187050	seq0041	raw	chromosome_03	+	WAAAG	805	809	-	CTTTT	AAAAG	5722918	5722923	5722919	5722923	-696	-691	-	upstream	none_or_unannotated	False	True	Cre03.g187000
+Cre03.g187050	seq0041	raw	chromosome_03	+	WAAAG	811	815	-	CTTTA	TAAAG	5722924	5722929	5722925	5722929	-690	-685	-	upstream	none_or_unannotated	False	True	Cre03.g187000
+Cre03.g187050	seq0041	raw	chromosome_03	+	WAAAG	1180	1184	-	CTTTT	AAAAG	5723293	5723298	5723294	5723298	-321	-316	-	upstream	none_or_unannotated	False	True	Cre03.g187000
+Cre06.g259650	seq0042	raw	chromosome_06	+	WAAAG	1540	1544	-	CTTTT	AAAAG	1395966	1395971	1395967	1395971	39	44	-	downstream	five_prime_UTR	False	True	Cre06.g259600
+Cre06.g259650	seq0042	raw	chromosome_06	+	WAAAG	1639	1643	-	CTTTT	AAAAG	1396065	1396070	1396066	1396070	138	143	-	downstream	five_prime_UTR	False	True	Cre06.g259600
+Cre13.g578350	seq0043	raw	chromosome_13	+	WAAAG	115	119	-	CTTTA	TAAAG	2226401	2226406	2226402	2226406	-1386	-1381	-	upstream	none_or_unannotated	False	True	Cre13.g578012
+Cre16.g655200	seq0044	raw	chromosome_16	+	WAAAG	1531	1535	+	TAAAG	TAAAG	1794640	1794645	1794641	1794645	30	35	+	downstream	five_prime_UTR	False	False	
+Cre16.g655200	seq0044	raw	chromosome_16	+	WAAAG	1555	1559	+	AAAAG	AAAAG	1794664	1794669	1794665	1794669	54	59	+	downstream	five_prime_UTR	False	False	
+Cre16.g655200	seq0044	CDS_masked	chromosome_16	+	WAAAG	1531	1535	+	TAAAG	TAAAG	1794640	1794645	1794641	1794645	30	35	+	downstream	five_prime_UTR	False	False	
+Cre16.g655200	seq0044	CDS_masked	chromosome_16	+	WAAAG	1555	1559	+	AAAAG	AAAAG	1794664	1794669	1794665	1794669	54	59	+	downstream	five_prime_UTR	False	False	

@@ -1,0 +1,9 @@
+{
+  "samples": "samples.tsv",
+  "counts": {
+    "dof": "../data/counts/dof.tsv.gz",
+    "psr1": "../data/counts/psr1.tsv.gz"
+  },
+  "annotations": "../data/annotations",
+  "agrigo": "../data/agrigo"
+}

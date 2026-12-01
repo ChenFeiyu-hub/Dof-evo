@@ -1,0 +1,271 @@
+gene	label	family	scope	row	module	focal	self_locus	contrast	project	testable	detected	state	log2_effect	q_family	availability
+Cre02.g111650	CrSPX2	PSR / SPX / VIP	additional	1	Outside	False	False	B	dof	True	False	not_detected	0.26157428032	0.703496496787	testable
+Cre02.g111650	CrSPX2	PSR / SPX / VIP	additional	1	Outside	False	False	B	psr1	True	False	not_detected	-0.217337346277	0.927707411952	testable
+Cre02.g111650	CrSPX2	PSR / SPX / VIP	additional	1	Outside	False	False	GL	dof	True	False	not_detected	-0.404381020165	0.167311575972	testable
+Cre02.g111650	CrSPX2	PSR / SPX / VIP	additional	1	Outside	False	False	GL	psr1	True	True	negative	-0.492317319715	0.00898472246246	testable
+Cre02.g111650	CrSPX2	PSR / SPX / VIP	additional	1	Outside	False	False	IL	dof	True	False	not_detected	-0.665955300485	0.281834269967	testable
+Cre02.g111650	CrSPX2	PSR / SPX / VIP	additional	1	Outside	False	False	IL	psr1	True	False	not_detected	-0.274979973438	0.828140474967	testable
+Cre03.g185500	CrVIP1	PSR / SPX / VIP	additional	2	Outside	False	False	B	dof	True	False	not_detected	-0.136466672541	0.840828358598	testable
+Cre03.g185500	CrVIP1	PSR / SPX / VIP	additional	2	Outside	False	False	B	psr1	True	False	not_detected	0.110286887314	0.996453527394	testable
+Cre03.g185500	CrVIP1	PSR / SPX / VIP	additional	2	Outside	False	False	GL	dof	True	False	not_detected	-0.0243950590648	0.957548988164	testable
+Cre03.g185500	CrVIP1	PSR / SPX / VIP	additional	2	Outside	False	False	GL	psr1	True	False	not_detected	0.0468771844884	0.906924987696	testable
+Cre03.g185500	CrVIP1	PSR / SPX / VIP	additional	2	Outside	False	False	IL	dof	True	False	not_detected	0.112071613477	0.899812323694	testable
+Cre03.g185500	CrVIP1	PSR / SPX / VIP	additional	2	Outside	False	False	IL	psr1	True	False	not_detected	-0.0634097028254	0.979166696201	testable
+Cre01.g052650	CrVIP2	PSR / SPX / VIP	additional	3	Outside	False	False	B	dof	True	False	not_detected	-0.168687880971	0.974405751246	testable
+Cre01.g052650	CrVIP2	PSR / SPX / VIP	additional	3	Outside	False	False	B	psr1	True	False	not_detected	-0.61804620625	0.698903308672	testable
+Cre01.g052650	CrVIP2	PSR / SPX / VIP	additional	3	Outside	False	False	GL	dof	True	False	not_detected	-0.786221666452	0.431946951443	testable
+Cre01.g052650	CrVIP2	PSR / SPX / VIP	additional	3	Outside	False	False	GL	psr1	True	False	not_detected	-0.34141069373	0.445775963675	testable
+Cre01.g052650	CrVIP2	PSR / SPX / VIP	additional	3	Outside	False	False	IL	dof	True	False	not_detected	-0.617533785481	0.834929908364	testable
+Cre01.g052650	CrVIP2	PSR / SPX / VIP	additional	3	Outside	False	False	IL	psr1	True	False	not_detected	0.27663551252	0.919350534195	testable
+Cre16.g648300	CrPHT6	PTA / PTB / PHT / PTC	additional	4	Outside	False	False	B	dof	True	False	not_detected	1.77765585968	0.297726031558	testable
+Cre16.g648300	CrPHT6	PTA / PTB / PHT / PTC	additional	4	Outside	False	False	B	psr1	True	False	not_detected	-0.786849910563	0.741040906706	testable
+Cre16.g648300	CrPHT6	PTA / PTB / PHT / PTC	additional	4	Outside	False	False	GL	dof	True	False	not_detected	-1.06008671171	0.297899557994	testable
+Cre16.g648300	CrPHT6	PTA / PTB / PHT / PTC	additional	4	Outside	False	False	GL	psr1	True	False	not_detected	-0.0830163660403	0.91131441785	testable
+Cre16.g648300	CrPHT6	PTA / PTB / PHT / PTC	additional	4	Outside	False	False	IL	dof	True	False	not_detected	-2.83774257138	0.131015723682	testable
+Cre16.g648300	CrPHT6	PTA / PTB / PHT / PTC	additional	4	Outside	False	False	IL	psr1	True	False	not_detected	0.703833544523	0.824443627622	testable
+Cre16.g675300	CrPHT8	PTA / PTB / PHT / PTC	additional	5	Outside	False	False	B	dof	True	False	not_detected	0.331727197547	0.54274946093	testable
+Cre16.g675300	CrPHT8	PTA / PTB / PHT / PTC	additional	5	Outside	False	False	B	psr1	True	False	not_detected	-0.790281989038	0.221321034807	testable
+Cre16.g675300	CrPHT8	PTA / PTB / PHT / PTC	additional	5	Outside	False	False	GL	dof	True	False	not_detected	-0.341015222372	0.2096993472	testable
+Cre16.g675300	CrPHT8	PTA / PTB / PHT / PTC	additional	5	Outside	False	False	GL	psr1	True	False	not_detected	0.124531665176	0.770076970253	testable
+Cre16.g675300	CrPHT8	PTA / PTB / PHT / PTC	additional	5	Outside	False	False	IL	dof	True	False	not_detected	-0.672742419919	0.214413065122	testable
+Cre16.g675300	CrPHT8	PTA / PTB / PHT / PTC	additional	5	Outside	False	False	IL	psr1	True	False	not_detected	0.914813654214	0.443509920356	testable
+Cre16.g686800	CrPTA2	PTA / PTB / PHT / PTC	additional	6	Outside	False	False	B	dof	True	False	not_detected	-0.910796581867	0.655623066457	testable
+Cre16.g686800	CrPTA2	PTA / PTB / PHT / PTC	additional	6	Outside	False	False	B	psr1	True	False	not_detected	-0.200923102118	0.963778867671	testable
+Cre16.g686800	CrPTA2	PTA / PTB / PHT / PTC	additional	6	Outside	False	False	GL	dof	True	False	not_detected	-0.26799995146	0.833321481409	testable
+Cre16.g686800	CrPTA2	PTA / PTB / PHT / PTC	additional	6	Outside	False	False	GL	psr1	True	False	not_detected	-0.108003409455	0.705641580542	testable
+Cre16.g686800	CrPTA2	PTA / PTB / PHT / PTC	additional	6	Outside	False	False	IL	dof	True	False	not_detected	0.642796630407	0.828408025987	testable
+Cre16.g686800	CrPTA2	PTA / PTB / PHT / PTC	additional	6	Outside	False	False	IL	psr1	True	False	not_detected	0.0929196926634	0.962301788859	testable
+Cre16.g686850	CrPTA4	PTA / PTB / PHT / PTC	additional	7	Outside	False	False	B	dof	True	False	not_detected	3.75606427995	0.629706000871	testable
+Cre16.g686850	CrPTA4	PTA / PTB / PHT / PTC	additional	7	Outside	False	False	B	psr1	True	False	not_detected	2.17409817259	0.799269975296	testable
+Cre16.g686850	CrPTA4	PTA / PTB / PHT / PTC	additional	7	Outside	False	False	GL	dof	True	True	negative	-6.60572398771	0.0418729486861	testable
+Cre16.g686850	CrPTA4	PTA / PTB / PHT / PTC	additional	7	Outside	False	False	GL	psr1	True	False	not_detected	-0.772989333352	0.335653870055	testable
+Cre16.g686850	CrPTA4	PTA / PTB / PHT / PTC	additional	7	Outside	False	False	IL	dof	True	False	not_detected	-10.3617882677	0.129114660214	testable
+Cre16.g686850	CrPTA4	PTA / PTB / PHT / PTC	additional	7	Outside	False	False	IL	psr1	True	False	not_detected	-2.94708750594	0.671576366204	testable
+Cre07.g325740	CrPTB3	PTA / PTB / PHT / PTC	additional	8	Outside	False	False	B	dof	True	False	not_detected	-0.642111635513	0.775093630877	testable
+Cre07.g325740	CrPTB3	PTA / PTB / PHT / PTC	additional	8	Outside	False	False	B	psr1	True	False	not_detected	-0.283548385706	0.994693799692	testable
+Cre07.g325740	CrPTB3	PTA / PTB / PHT / PTC	additional	8	Outside	False	False	GL	dof	True	False	not_detected	-0.712906917943	0.468844610983	testable
+Cre07.g325740	CrPTB3	PTA / PTB / PHT / PTC	additional	8	Outside	False	False	GL	psr1	True	True	negative	-3.66748671152	4.10057935294e-18	testable
+Cre07.g325740	CrPTB3	PTA / PTB / PHT / PTC	additional	8	Outside	False	False	IL	dof	True	False	not_detected	-0.0707952824298	0.989007845384	testable
+Cre07.g325740	CrPTB3	PTA / PTB / PHT / PTC	additional	8	Outside	False	False	IL	psr1	True	True	negative	-3.38393832581	0.000873788973798	testable
+Cre16.g655200	CrPTB6	PTA / PTB / PHT / PTC	additional	9	Outside	False	False	B	dof	True	False	not_detected	0.29633897935	0.929163783521	testable
+Cre16.g655200	CrPTB6	PTA / PTB / PHT / PTC	additional	9	Outside	False	False	B	psr1	True	False	not_detected	1.44083693708	0.896130400983	testable
+Cre16.g655200	CrPTB6	PTA / PTB / PHT / PTC	additional	9	Outside	False	False	GL	dof	True	False	not_detected	-0.162830774196	0.915997213574	testable
+Cre16.g655200	CrPTB6	PTA / PTB / PHT / PTC	additional	9	Outside	False	False	GL	psr1	True	False	not_detected	-1.49835698039	0.268399987039	testable
+Cre16.g655200	CrPTB6	PTA / PTB / PHT / PTC	additional	9	Outside	False	False	IL	dof	True	False	not_detected	-0.459169753546	0.885374629503	testable
+Cre16.g655200	CrPTB6	PTA / PTB / PHT / PTC	additional	9	Outside	False	False	IL	psr1	True	False	not_detected	-2.93919391746	0.624672515315	testable
+Cre02.g144600	CrPTB9	PTA / PTB / PHT / PTC	additional	10	Outside	False	False	B	dof	True	False	not_detected	4.244578254	0.540448592047	testable
+Cre02.g144600	CrPTB9	PTA / PTB / PHT / PTC	additional	10	Outside	False	False	B	psr1	True	False	not_detected	-0.122728281848	0.997826128428	testable
+Cre02.g144600	CrPTB9	PTA / PTB / PHT / PTC	additional	10	Outside	False	False	GL	dof	True	False	not_detected	-1.92391959768	0.64025514515	testable
+Cre02.g144600	CrPTB9	PTA / PTB / PHT / PTC	additional	10	Outside	False	False	GL	psr1	True	False	not_detected	-0.737043280404	0.0997503497941	testable
+Cre02.g144600	CrPTB9	PTA / PTB / PHT / PTC	additional	10	Outside	False	False	IL	dof	True	False	not_detected	-6.16849785168	0.424059120843	testable
+Cre02.g144600	CrPTB9	PTA / PTB / PHT / PTC	additional	10	Outside	False	False	IL	psr1	True	False	not_detected	-0.614314998556	0.82834641563	testable
+Cre02.g144650	CrPTB12	PTA / PTB / PHT / PTC	additional	11	Outside	False	False	B	dof	True	False	not_detected	5.4087843002	0.0591534581773	testable
+Cre02.g144650	CrPTB12	PTA / PTB / PHT / PTC	additional	11	Outside	False	False	B	psr1	True	False	not_detected	0.11718740535	0.999522543493	testable
+Cre02.g144650	CrPTB12	PTA / PTB / PHT / PTC	additional	11	Outside	False	False	GL	dof	True	False	not_detected	-1.26782383039	0.60783820155	testable
+Cre02.g144650	CrPTB12	PTA / PTB / PHT / PTC	additional	11	Outside	False	False	GL	psr1	True	False	not_detected	-1.36348801575	0.298856599521	testable
+Cre02.g144650	CrPTB12	PTA / PTB / PHT / PTC	additional	11	Outside	False	False	IL	dof	True	False	not_detected	-6.67660813059	0.0613229431447	testable
+Cre02.g144650	CrPTB12	PTA / PTB / PHT / PTC	additional	11	Outside	False	False	IL	psr1	True	False	not_detected	-1.4806754211	0.845780460315	testable
+Cre12.g493404	CrPTBx	PTA / PTB / PHT / PTC	additional	12	Outside	False	False	B	dof	True	False	not_detected	-1.00867074314	0.367782533008	testable
+Cre12.g493404	CrPTBx	PTA / PTB / PHT / PTC	additional	12	Outside	False	False	B	psr1	True	False	not_detected	0.327924644826	0.983978916036	testable
+Cre12.g493404	CrPTBx	PTA / PTB / PHT / PTC	additional	12	Outside	False	False	GL	dof	True	False	not_detected	-0.0720553954549	0.951948821334	testable
+Cre12.g493404	CrPTBx	PTA / PTB / PHT / PTC	additional	12	Outside	False	False	GL	psr1	True	False	not_detected	0.184094215953	0.794259622931	testable
+Cre12.g493404	CrPTBx	PTA / PTB / PHT / PTC	additional	12	Outside	False	False	IL	dof	True	False	not_detected	0.936615347688	0.546915223867	testable
+Cre12.g493404	CrPTBx	PTA / PTB / PHT / PTC	additional	12	Outside	False	False	IL	psr1	True	False	not_detected	-0.143830428874	0.9743169406	testable
+Cre03.g146207	CrMPA1	MPA / MPC / PAP / PHO / NTP	additional	13	Outside	False	False	B	dof	True	False	not_detected	-1.57001168198	0.555000222564	testable
+Cre03.g146207	CrMPA1	MPA / MPC / PAP / PHO / NTP	additional	13	Outside	False	False	B	psr1	True	False	not_detected	0.56329200822	0.994693799692	testable
+Cre03.g146207	CrMPA1	MPA / MPC / PAP / PHO / NTP	additional	13	Outside	False	False	GL	dof	True	True	negative	-2.25553053015	0.0490438676707	testable
+Cre03.g146207	CrMPA1	MPA / MPC / PAP / PHO / NTP	additional	13	Outside	False	False	GL	psr1	True	True	negative	-2.71846273328	0.00701779479829	testable
+Cre03.g146207	CrMPA1	MPA / MPC / PAP / PHO / NTP	additional	13	Outside	False	False	IL	dof	True	False	not_detected	-0.685518848172	0.881823721489	testable
+Cre03.g146207	CrMPA1	MPA / MPC / PAP / PHO / NTP	additional	13	Outside	False	False	IL	psr1	True	False	not_detected	-3.2817547415	0.429764399263	testable
+Cre12.g500200	CrMPA2	MPA / MPC / PAP / PHO / NTP	additional	14	Outside	False	False	B	dof	True	False	not_detected	-2.4896753421	0.498772846978	testable
+Cre12.g500200	CrMPA2	MPA / MPC / PAP / PHO / NTP	additional	14	Outside	False	False	B	psr1	True	False	not_detected	-0.818589884842	0.997014676881	testable
+Cre12.g500200	CrMPA2	MPA / MPC / PAP / PHO / NTP	additional	14	Outside	False	False	GL	dof	True	False	not_detected	-0.395212793378	0.799957951686	testable
+Cre12.g500200	CrMPA2	MPA / MPC / PAP / PHO / NTP	additional	14	Outside	False	False	GL	psr1	True	False	not_detected	-1.59090369328	0.447937975412	testable
+Cre12.g500200	CrMPA2	MPA / MPC / PAP / PHO / NTP	additional	14	Outside	False	False	IL	dof	True	False	not_detected	2.09446254873	0.635229274605	testable
+Cre12.g500200	CrMPA2	MPA / MPC / PAP / PHO / NTP	additional	14	Outside	False	False	IL	psr1	True	False	not_detected	-0.772313808443	0.965079856078	testable
+Cre11.g468500	CrMPA8	MPA / MPC / PAP / PHO / NTP	additional	15	Outside	False	False	B	dof	True	False	not_detected	0.123731885782	0.896989023382	testable
+Cre11.g468500	CrMPA8	MPA / MPC / PAP / PHO / NTP	additional	15	Outside	False	False	B	psr1	True	False	not_detected	0.414815780221	0.958864774018	testable
+Cre11.g468500	CrMPA8	MPA / MPC / PAP / PHO / NTP	additional	15	Outside	False	False	GL	dof	True	False	not_detected	-0.144793877879	0.698957178637	testable
+Cre11.g468500	CrMPA8	MPA / MPC / PAP / PHO / NTP	additional	15	Outside	False	False	GL	psr1	True	False	not_detected	0.343316432666	0.531626406961	testable
+Cre11.g468500	CrMPA8	MPA / MPC / PAP / PHO / NTP	additional	15	Outside	False	False	IL	dof	True	False	not_detected	-0.268525763661	0.760054279963	testable
+Cre11.g468500	CrMPA8	MPA / MPC / PAP / PHO / NTP	additional	15	Outside	False	False	IL	psr1	True	False	not_detected	-0.071499347555	0.986492286946	testable
+Cre11.g476700	CrMPA9	MPA / MPC / PAP / PHO / NTP	additional	16	Outside	False	False	B	dof	False	False	unavailable	NA	NA	not_testable_for_contrast
+Cre11.g476700	CrMPA9	MPA / MPC / PAP / PHO / NTP	additional	16	Outside	False	False	B	psr1	True	False	not_detected	1.43841990415	0.946746093455	testable
+Cre11.g476700	CrMPA9	MPA / MPC / PAP / PHO / NTP	additional	16	Outside	False	False	GL	dof	True	False	not_detected	-0.891401922114	0.78733194308	testable
+Cre11.g476700	CrMPA9	MPA / MPC / PAP / PHO / NTP	additional	16	Outside	False	False	GL	psr1	True	True	negative	-2.58798482325	0.0123887918685	testable
+Cre11.g476700	CrMPA9	MPA / MPC / PAP / PHO / NTP	additional	16	Outside	False	False	IL	dof	True	False	not_detected	-0.680368929594	0.95003476294	testable
+Cre11.g476700	CrMPA9	MPA / MPC / PAP / PHO / NTP	additional	16	Outside	False	False	IL	psr1	True	False	not_detected	-4.02640472741	0.437046402726	testable
+Cre13.g578350	CrMPA11	MPA / MPC / PAP / PHO / NTP	additional	17	Outside	False	False	B	dof	True	False	not_detected	0.432195412466	0.808864624782	testable
+Cre13.g578350	CrMPA11	MPA / MPC / PAP / PHO / NTP	additional	17	Outside	False	False	B	psr1	True	False	not_detected	-0.550631458525	0.87619869773	testable
+Cre13.g578350	CrMPA11	MPA / MPC / PAP / PHO / NTP	additional	17	Outside	False	False	GL	dof	True	False	not_detected	-0.933461572721	0.12648601308	testable
+Cre13.g578350	CrMPA11	MPA / MPC / PAP / PHO / NTP	additional	17	Outside	False	False	GL	psr1	True	False	not_detected	-0.575384930481	0.23700104782	testable
+Cre13.g578350	CrMPA11	MPA / MPC / PAP / PHO / NTP	additional	17	Outside	False	False	IL	dof	True	False	not_detected	-1.36565698519	0.343884599813	testable
+Cre13.g578350	CrMPA11	MPA / MPC / PAP / PHO / NTP	additional	17	Outside	False	False	IL	psr1	True	False	not_detected	-0.0247534719564	0.996002477689	testable
+Cre12.g515750	CrNTP5	MPA / MPC / PAP / PHO / NTP	additional	18	Outside	False	False	B	dof	True	False	not_detected	0.64195346758	0.558887186724	testable
+Cre12.g515750	CrNTP5	MPA / MPC / PAP / PHO / NTP	additional	18	Outside	False	False	B	psr1	True	False	not_detected	-0.191704757334	0.941613075825	testable
+Cre12.g515750	CrNTP5	MPA / MPC / PAP / PHO / NTP	additional	18	Outside	False	False	GL	dof	True	False	not_detected	-0.341467450758	0.57797798804	testable
+Cre12.g515750	CrNTP5	MPA / MPC / PAP / PHO / NTP	additional	18	Outside	False	False	GL	psr1	True	False	not_detected	-0.0165087585423	0.95050544013	testable
+Cre12.g515750	CrNTP5	MPA / MPC / PAP / PHO / NTP	additional	18	Outside	False	False	IL	dof	True	False	not_detected	-0.983420918338	0.410223251474	testable
+Cre12.g515750	CrNTP5	MPA / MPC / PAP / PHO / NTP	additional	18	Outside	False	False	IL	psr1	True	False	not_detected	0.175195998792	0.890457006063	testable
+Cre06.g259650	CrPAP6	MPA / MPC / PAP / PHO / NTP	additional	19	Outside	False	False	B	dof	True	False	not_detected	-0.249596875285	0.764967777302	testable
+Cre06.g259650	CrPAP6	MPA / MPC / PAP / PHO / NTP	additional	19	Outside	False	False	B	psr1	True	False	not_detected	-0.325235110214	0.953093529551	testable
+Cre06.g259650	CrPAP6	MPA / MPC / PAP / PHO / NTP	additional	19	Outside	False	False	GL	dof	True	False	not_detected	-0.253642011177	0.509822342785	testable
+Cre06.g259650	CrPAP6	MPA / MPC / PAP / PHO / NTP	additional	19	Outside	False	False	GL	psr1	True	False	not_detected	-0.0439409435815	0.932459554301	testable
+Cre06.g259650	CrPAP6	MPA / MPC / PAP / PHO / NTP	additional	19	Outside	False	False	IL	dof	True	False	not_detected	-0.00404513589123	1	testable
+Cre06.g259650	CrPAP6	MPA / MPC / PAP / PHO / NTP	additional	19	Outside	False	False	IL	psr1	True	False	not_detected	0.281294166632	0.907318601954	testable
+Cre05.g239850	CrPHOD	MPA / MPC / PAP / PHO / NTP	additional	20	Outside	False	False	B	dof	False	False	unavailable	NA	NA	not_testable_for_contrast
+Cre05.g239850	CrPHOD	MPA / MPC / PAP / PHO / NTP	additional	20	Outside	False	False	B	psr1	True	False	not_detected	-1.84532172479	0.51690325856	testable
+Cre05.g239850	CrPHOD	MPA / MPC / PAP / PHO / NTP	additional	20	Outside	False	False	GL	dof	True	False	not_detected	-2.24760011251	0.576179885966	testable
+Cre05.g239850	CrPHOD	MPA / MPC / PAP / PHO / NTP	additional	20	Outside	False	False	GL	psr1	True	True	negative	-2.2313621513	0.000698031452775	testable
+Cre05.g239850	CrPHOD	MPA / MPC / PAP / PHO / NTP	additional	20	Outside	False	False	IL	dof	True	False	not_detected	-2.03656777485	0.871678261921	testable
+Cre05.g239850	CrPHOD	MPA / MPC / PAP / PHO / NTP	additional	20	Outside	False	False	IL	psr1	True	False	not_detected	-0.386040426508	0.959944940988	testable
+Cre07.g345200	CrPPX	VTC / VTCL / PPX	additional	21	Outside	False	False	B	dof	True	False	not_detected	0.434880660379	0.734037613344	testable
+Cre07.g345200	CrPPX	VTC / VTCL / PPX	additional	21	Outside	False	False	B	psr1	True	False	not_detected	-0.141538859567	0.986581951551	testable
+Cre07.g345200	CrPPX	VTC / VTCL / PPX	additional	21	Outside	False	False	GL	dof	True	False	not_detected	-0.476926123057	0.410926453926	testable
+Cre07.g345200	CrPPX	VTC / VTCL / PPX	additional	21	Outside	False	False	GL	psr1	True	False	not_detected	-0.321920006511	0.191240958265	testable
+Cre07.g345200	CrPPX	VTC / VTCL / PPX	additional	21	Outside	False	False	IL	dof	True	False	not_detected	-0.911806783436	0.462294004599	testable
+Cre07.g345200	CrPPX	VTC / VTCL / PPX	additional	21	Outside	False	False	IL	psr1	True	False	not_detected	-0.180381146945	0.913485625758	testable
+Cre01.g005500	CrVTCL1	VTC / VTCL / PPX	additional	22	Outside	False	False	B	dof	True	False	not_detected	0.412461328477	0.709965075472	testable
+Cre01.g005500	CrVTCL1	VTC / VTCL / PPX	additional	22	Outside	False	False	B	psr1	True	False	not_detected	0.00288725415866	1	testable
+Cre01.g005500	CrVTCL1	VTC / VTCL / PPX	additional	22	Outside	False	False	GL	dof	True	False	not_detected	0.356384724253	0.499758877058	testable
+Cre01.g005500	CrVTCL1	VTC / VTCL / PPX	additional	22	Outside	False	False	GL	psr1	True	False	not_detected	-0.359305034969	0.104743637721	testable
+Cre01.g005500	CrVTCL1	VTC / VTCL / PPX	additional	22	Outside	False	False	IL	dof	True	False	not_detected	-0.0560766042242	0.981965458433	testable
+Cre01.g005500	CrVTCL1	VTC / VTCL / PPX	additional	22	Outside	False	False	IL	psr1	True	False	not_detected	-0.362192289128	0.785836191574	testable
+Cre10.g461500	CrVTCL2	VTC / VTCL / PPX	additional	23	NA	False	False	B	dof	False	False	unavailable	NA	NA	annotation_unavailable
+Cre10.g461500	CrVTCL2	VTC / VTCL / PPX	additional	23	NA	False	False	B	psr1	False	False	unavailable	NA	NA	annotation_unavailable
+Cre10.g461500	CrVTCL2	VTC / VTCL / PPX	additional	23	NA	False	False	GL	dof	False	False	unavailable	NA	NA	annotation_unavailable
+Cre10.g461500	CrVTCL2	VTC / VTCL / PPX	additional	23	NA	False	False	GL	psr1	False	False	unavailable	NA	NA	annotation_unavailable
+Cre10.g461500	CrVTCL2	VTC / VTCL / PPX	additional	23	NA	False	False	IL	dof	False	False	unavailable	NA	NA	annotation_unavailable
+Cre10.g461500	CrVTCL2	VTC / VTCL / PPX	additional	23	NA	False	False	IL	psr1	False	False	unavailable	NA	NA	annotation_unavailable
+Cre12.g495100	CrPSR1	PSR / SPX / VIP	additional	24	Outside	False	True	B	dof	True	False	not_detected	1.59642179158	0.106111083464	testable
+Cre12.g495100	CrPSR1	PSR / SPX / VIP	additional	24	Outside	False	True	B	psr1	True	False	not_detected	-0.228074503915	0.971739729315	testable
+Cre12.g495100	CrPSR1	PSR / SPX / VIP	additional	24	Outside	False	True	GL	dof	True	False	not_detected	-0.157317087859	0.880478274522	testable
+Cre12.g495100	CrPSR1	PSR / SPX / VIP	additional	24	Outside	False	True	GL	psr1	True	True	negative	-1.48839056476	4.88519426417e-11	testable
+Cre12.g495100	CrPSR1	PSR / SPX / VIP	additional	24	Outside	False	True	IL	dof	True	False	not_detected	-1.75373887944	0.172020806199	testable
+Cre12.g495100	CrPSR1	PSR / SPX / VIP	additional	24	Outside	False	True	IL	psr1	True	False	not_detected	-1.26031606084	0.0786076883746	testable
+Cre06.g251650	CrPTC1	PTA / PTB / PHT / PTC	figure3	1	MO	True	False	B	dof	True	True	negative	-0.759162223317	0.021785723066	testable
+Cre06.g251650	CrPTC1	PTA / PTB / PHT / PTC	figure3	1	MO	True	False	B	psr1	True	False	not_detected	0.280863533197	0.963778867671	testable
+Cre06.g251650	CrPTC1	PTA / PTB / PHT / PTC	figure3	1	MO	True	False	GL	dof	True	False	not_detected	0.0212487221251	0.964002296402	testable
+Cre06.g251650	CrPTC1	PTA / PTB / PHT / PTC	figure3	1	MO	True	False	GL	psr1	True	False	not_detected	0.238153359375	0.542566593	testable
+Cre06.g251650	CrPTC1	PTA / PTB / PHT / PTC	figure3	1	MO	True	False	IL	dof	True	False	not_detected	0.780410945442	0.0731660650966	testable
+Cre06.g251650	CrPTC1	PTA / PTB / PHT / PTC	figure3	1	MO	True	False	IL	psr1	True	False	not_detected	-0.0427101738218	0.9892207702	testable
+Cre12.g489400	CrPTB7	PTA / PTB / PHT / PTC	figure3	2	M09	True	False	B	dof	True	True	negative	-1.81498650681	0.0106195803216	testable
+Cre12.g489400	CrPTB7	PTA / PTB / PHT / PTC	figure3	2	M09	True	False	B	psr1	True	False	not_detected	-0.299610884781	0.969759042701	testable
+Cre12.g489400	CrPTB7	PTA / PTB / PHT / PTC	figure3	2	M09	True	False	GL	dof	True	False	not_detected	-0.433099927999	0.438760418223	testable
+Cre12.g489400	CrPTB7	PTA / PTB / PHT / PTC	figure3	2	M09	True	False	GL	psr1	True	True	negative	-0.84190517623	0.0172331596787	testable
+Cre12.g489400	CrPTB7	PTA / PTB / PHT / PTC	figure3	2	M09	True	False	IL	dof	True	False	not_detected	1.38188657881	0.175326857955	testable
+Cre12.g489400	CrPTB7	PTA / PTB / PHT / PTC	figure3	2	M09	True	False	IL	psr1	True	False	not_detected	-0.542294291449	0.817573551559	testable
+Cre07.g325741	CrPTB2	PTA / PTB / PHT / PTC	figure3	3	M09	True	False	B	dof	True	False	not_detected	0.810817401204	0.0641142902726	testable
+Cre07.g325741	CrPTB2	PTA / PTB / PHT / PTC	figure3	3	M09	True	False	B	psr1	True	False	not_detected	-0.414337477366	0.952018440011	testable
+Cre07.g325741	CrPTB2	PTA / PTB / PHT / PTC	figure3	3	M09	True	False	GL	dof	True	True	negative	-0.901153161904	0.000247734512016	testable
+Cre07.g325741	CrPTB2	PTA / PTB / PHT / PTC	figure3	3	M09	True	False	GL	psr1	True	True	negative	-2.44359672622	3.50388290512e-13	testable
+Cre07.g325741	CrPTB2	PTA / PTB / PHT / PTC	figure3	3	M09	True	False	IL	dof	True	True	negative	-1.71197056311	0.000194794787995	testable
+Cre07.g325741	CrPTB2	PTA / PTB / PHT / PTC	figure3	3	M09	True	False	IL	psr1	True	True	negative	-2.02925924885	0.0350612502483	testable
+Cre08.g359300	CrPHO1	MPA / MPC / PAP / PHO / NTP	figure3	4	M09	True	False	B	dof	True	False	not_detected	0.743419606737	0.549497575444	testable
+Cre08.g359300	CrPHO1	MPA / MPC / PAP / PHO / NTP	figure3	4	M09	True	False	B	psr1	True	False	not_detected	1.58251914536	0.893344304705	testable
+Cre08.g359300	CrPHO1	MPA / MPC / PAP / PHO / NTP	figure3	4	M09	True	False	GL	dof	True	True	negative	-1.59515908543	0.000183078360554	testable
+Cre08.g359300	CrPHO1	MPA / MPC / PAP / PHO / NTP	figure3	4	M09	True	False	GL	psr1	True	True	negative	-5.73532749836	3.59641955459e-08	testable
+Cre08.g359300	CrPHO1	MPA / MPC / PAP / PHO / NTP	figure3	4	M09	True	False	IL	dof	True	True	negative	-2.33857869216	0.0178458633583	testable
+Cre08.g359300	CrPHO1	MPA / MPC / PAP / PHO / NTP	figure3	4	M09	True	False	IL	psr1	True	True	negative	-7.31784664372	0.00331469829629	testable
+Cre02.g075050	CrPTA1	PTA / PTB / PHT / PTC	figure3	5	M01N	False	False	B	dof	True	False	not_detected	-0.0241266938137	1	testable
+Cre02.g075050	CrPTA1	PTA / PTB / PHT / PTC	figure3	5	M01N	False	False	B	psr1	True	False	not_detected	-0.187460500153	0.986581951551	testable
+Cre02.g075050	CrPTA1	PTA / PTB / PHT / PTC	figure3	5	M01N	False	False	GL	dof	True	True	positive	1.2358259135	1.39590940433e-06	testable
+Cre02.g075050	CrPTA1	PTA / PTB / PHT / PTC	figure3	5	M01N	False	False	GL	psr1	True	True	positive	0.764689953776	0.00970875515137	testable
+Cre02.g075050	CrPTA1	PTA / PTB / PHT / PTC	figure3	5	M01N	False	False	IL	dof	True	True	positive	1.25995260732	0.0204567113974	testable
+Cre02.g075050	CrPTA1	PTA / PTB / PHT / PTC	figure3	5	M01N	False	False	IL	psr1	True	False	not_detected	0.952150453929	0.416363665392	testable
+Cre12.g491600	CrPTB1	PTA / PTB / PHT / PTC	figure3	6	M01	False	False	B	dof	True	False	not_detected	-0.626191336455	0.32928831672	testable
+Cre12.g491600	CrPTB1	PTA / PTB / PHT / PTC	figure3	6	M01	False	False	B	psr1	True	False	not_detected	-0.23108742193	0.961664784231	testable
+Cre12.g491600	CrPTB1	PTA / PTB / PHT / PTC	figure3	6	M01	False	False	GL	dof	True	False	not_detected	0.519930653333	0.16096826898	testable
+Cre12.g491600	CrPTB1	PTA / PTB / PHT / PTC	figure3	6	M01	False	False	GL	psr1	True	False	not_detected	-0.145217905137	0.668352761756	testable
+Cre12.g491600	CrPTB1	PTA / PTB / PHT / PTC	figure3	6	M01	False	False	IL	dof	True	False	not_detected	1.14612198979	0.0947951413463	testable
+Cre12.g491600	CrPTB1	PTA / PTB / PHT / PTC	figure3	6	M01	False	False	IL	psr1	True	False	not_detected	0.0858695167929	0.970731336895	testable
+Cre16.g686750	CrPTA3	PTA / PTB / PHT / PTC	figure3	7	M04	False	False	B	dof	True	False	not_detected	-0.660252751105	0.573078616299	testable
+Cre16.g686750	CrPTA3	PTA / PTB / PHT / PTC	figure3	7	M04	False	False	B	psr1	True	False	not_detected	0.457002785906	0.995805374635	testable
+Cre16.g686750	CrPTA3	PTA / PTB / PHT / PTC	figure3	7	M04	False	False	GL	dof	True	False	not_detected	0.966702721105	0.157834276572	testable
+Cre16.g686750	CrPTA3	PTA / PTB / PHT / PTC	figure3	7	M04	False	False	GL	psr1	True	True	positive	2.33867094059	0.0110794970348	testable
+Cre16.g686750	CrPTA3	PTA / PTB / PHT / PTC	figure3	7	M04	False	False	IL	dof	True	False	not_detected	1.62695547221	0.173714354497	testable
+Cre16.g686750	CrPTA3	PTA / PTB / PHT / PTC	figure3	7	M04	False	False	IL	psr1	True	False	not_detected	1.88166815468	0.753931686051	testable
+Cre03.g172300	CrMPC5	MPA / MPC / PAP / PHO / NTP	figure3	8	M06	False	False	B	dof	True	False	not_detected	0.312778688098	0.505331999348	testable
+Cre03.g172300	CrMPC5	MPA / MPC / PAP / PHO / NTP	figure3	8	M06	False	False	B	psr1	True	False	not_detected	-0.255622651168	0.996453527394	testable
+Cre03.g172300	CrMPC5	MPA / MPC / PAP / PHO / NTP	figure3	8	M06	False	False	GL	dof	True	True	negative	-0.735856893164	0.000124633281662	testable
+Cre03.g172300	CrMPC5	MPA / MPC / PAP / PHO / NTP	figure3	8	M06	False	False	GL	psr1	True	False	not_detected	0.397336334993	0.58731562792	testable
+Cre03.g172300	CrMPC5	MPA / MPC / PAP / PHO / NTP	figure3	8	M06	False	False	IL	dof	True	True	negative	-1.04863558126	0.00706762226811	testable
+Cre03.g172300	CrMPC5	MPA / MPC / PAP / PHO / NTP	figure3	8	M06	False	False	IL	psr1	True	False	not_detected	0.652958986161	0.863309835783	testable
+Cre03.g187050	CrPHT3	PTA / PTB / PHT / PTC	figure3	9	M06N	False	False	B	dof	True	False	not_detected	0.162766033412	0.93549361324	testable
+Cre03.g187050	CrPHT3	PTA / PTB / PHT / PTC	figure3	9	M06N	False	False	B	psr1	True	False	not_detected	0.802829837796	0.429380039949	testable
+Cre03.g187050	CrPHT3	PTA / PTB / PHT / PTC	figure3	9	M06N	False	False	GL	dof	True	True	positive	0.956426898681	0.0413459187953	testable
+Cre03.g187050	CrPHT3	PTA / PTB / PHT / PTC	figure3	9	M06N	False	False	GL	psr1	True	False	not_detected	0.232762548218	0.609944962985	testable
+Cre03.g187050	CrPHT3	PTA / PTB / PHT / PTC	figure3	9	M06N	False	False	IL	dof	True	False	not_detected	0.793660865269	0.527462108293	testable
+Cre03.g187050	CrPHT3	PTA / PTB / PHT / PTC	figure3	9	M06N	False	False	IL	psr1	True	False	not_detected	-0.570067289578	0.810966657895	testable
+Cre02.g144750	CrPTB4	PTA / PTB / PHT / PTC	figure3	10	M08	False	False	B	dof	True	False	not_detected	1.07033524849	0.0514100110907	testable
+Cre02.g144750	CrPTB4	PTA / PTB / PHT / PTC	figure3	10	M08	False	False	B	psr1	True	False	not_detected	0.0563244405831	1	testable
+Cre02.g144750	CrPTB4	PTA / PTB / PHT / PTC	figure3	10	M08	False	False	GL	dof	True	True	negative	-1.55825535386	1.19250806362e-07	testable
+Cre02.g144750	CrPTB4	PTA / PTB / PHT / PTC	figure3	10	M08	False	False	GL	psr1	True	False	not_detected	-1.97495466679	0.0969037377398	testable
+Cre02.g144750	CrPTB4	PTA / PTB / PHT / PTC	figure3	10	M08	False	False	IL	dof	True	True	negative	-2.62859060235	2.38658902398e-06	testable
+Cre02.g144750	CrPTB4	PTA / PTB / PHT / PTC	figure3	10	M08	False	False	IL	psr1	True	False	not_detected	-2.03127910737	0.774175725521	testable
+Cre12.g510250	CrVTC1	VTC / VTCL / PPX	figure3	11	M08	False	False	B	dof	True	False	not_detected	0.135410850107	0.8428390559	testable
+Cre12.g510250	CrVTC1	VTC / VTCL / PPX	figure3	11	M08	False	False	B	psr1	True	False	not_detected	0.306090713982	0.966016761014	testable
+Cre12.g510250	CrVTC1	VTC / VTCL / PPX	figure3	11	M08	False	False	GL	dof	True	True	negative	-1.04787121612	4.14921869788e-09	testable
+Cre12.g510250	CrVTC1	VTC / VTCL / PPX	figure3	11	M08	False	False	GL	psr1	True	False	not_detected	-0.467204034884	0.231831724432	testable
+Cre12.g510250	CrVTC1	VTC / VTCL / PPX	figure3	11	M08	False	False	IL	dof	True	True	negative	-1.18328206623	0.00185311730278	testable
+Cre12.g510250	CrVTC1	VTC / VTCL / PPX	figure3	11	M08	False	False	IL	psr1	True	False	not_detected	-0.773294748866	0.688899292547	testable
+Cre09.g402775	CrVTC4	VTC / VTCL / PPX	figure3	12	M08	False	False	B	dof	True	False	not_detected	0.280854528959	0.590727758979	testable
+Cre09.g402775	CrVTC4	VTC / VTCL / PPX	figure3	12	M08	False	False	B	psr1	True	False	not_detected	-0.0512295143503	0.999522543493	testable
+Cre09.g402775	CrVTC4	VTC / VTCL / PPX	figure3	12	M08	False	False	GL	dof	True	True	negative	-0.563272658814	0.0079895453774	testable
+Cre09.g402775	CrVTC4	VTC / VTCL / PPX	figure3	12	M08	False	False	GL	psr1	True	True	negative	-0.888717255581	0.00477772843117	testable
+Cre09.g402775	CrVTC4	VTC / VTCL / PPX	figure3	12	M08	False	False	IL	dof	True	False	not_detected	-0.844127187773	0.056007002261	testable
+Cre09.g402775	CrVTC4	VTC / VTCL / PPX	figure3	12	M08	False	False	IL	psr1	True	False	not_detected	-0.837487741231	0.619305966739	testable
+Cre09.g402812	CrVTCL3	VTC / VTCL / PPX	figure3	13	M08	False	False	B	dof	True	True	positive	0.759332252555	0.00243751107638	testable
+Cre09.g402812	CrVTCL3	VTC / VTCL / PPX	figure3	13	M08	False	False	B	psr1	True	False	not_detected	-0.172421481107	0.994693799692	testable
+Cre09.g402812	CrVTCL3	VTC / VTCL / PPX	figure3	13	M08	False	False	GL	dof	True	True	negative	-0.492341264614	0.00200520598249	testable
+Cre09.g402812	CrVTCL3	VTC / VTCL / PPX	figure3	13	M08	False	False	GL	psr1	True	True	negative	-0.920697389137	0.00111929523537	testable
+Cre09.g402812	CrVTCL3	VTC / VTCL / PPX	figure3	13	M08	False	False	IL	dof	True	True	negative	-1.25167351717	1.0137616215e-05	testable
+Cre09.g402812	CrVTCL3	VTC / VTCL / PPX	figure3	13	M08	False	False	IL	psr1	True	False	not_detected	-0.748275908031	0.641864703794	testable
+Cre16.g672250	CrMPA13	MPA / MPC / PAP / PHO / NTP	figure3	14	M09	False	False	B	dof	False	False	unavailable	NA	NA	not_testable_for_contrast
+Cre16.g672250	CrMPA13	MPA / MPC / PAP / PHO / NTP	figure3	14	M09	False	False	B	psr1	True	False	not_detected	1.51536660301	0.959987796406	testable
+Cre16.g672250	CrMPA13	MPA / MPC / PAP / PHO / NTP	figure3	14	M09	False	False	GL	dof	True	True	negative	-2.63004363993	4.95662681773e-17	testable
+Cre16.g672250	CrMPA13	MPA / MPC / PAP / PHO / NTP	figure3	14	M09	False	False	GL	psr1	True	True	negative	-5.76159673263	9.14412222849e-06	testable
+Cre16.g672250	CrMPA13	MPA / MPC / PAP / PHO / NTP	figure3	14	M09	False	False	IL	dof	True	False	not_detected	-2.41901030583	0.499724178368	testable
+Cre16.g672250	CrMPA13	MPA / MPC / PAP / PHO / NTP	figure3	14	M09	False	False	IL	psr1	True	False	not_detected	-7.27696333564	0.0581406862917	testable
+Cre04.g216700	CrPHOX	MPA / MPC / PAP / PHO / NTP	figure3	15	M09N	False	False	B	dof	True	False	not_detected	0.0629406630743	1	testable
+Cre04.g216700	CrPHOX	MPA / MPC / PAP / PHO / NTP	figure3	15	M09N	False	False	B	psr1	True	False	not_detected	1.31604941831	0.468099412031	testable
+Cre04.g216700	CrPHOX	MPA / MPC / PAP / PHO / NTP	figure3	15	M09N	False	False	GL	dof	True	True	negative	-1.94950287474	0.00478374282112	testable
+Cre04.g216700	CrPHOX	MPA / MPC / PAP / PHO / NTP	figure3	15	M09N	False	False	GL	psr1	True	True	negative	-4.09724477347	1.03821501688e-16	testable
+Cre04.g216700	CrPHOX	MPA / MPC / PAP / PHO / NTP	figure3	15	M09N	False	False	IL	dof	True	False	not_detected	-2.01244353781	0.25570671546	testable
+Cre04.g216700	CrPHOX	MPA / MPC / PAP / PHO / NTP	figure3	15	M09N	False	False	IL	psr1	True	True	negative	-5.41329419177	3.73427388462e-08	testable
+Cre02.g144700	CrPTB5	PTA / PTB / PHT / PTC	figure3	16	M09	False	False	B	dof	True	False	not_detected	2.02426244212	0.262053936185	testable
+Cre02.g144700	CrPTB5	PTA / PTB / PHT / PTC	figure3	16	M09	False	False	B	psr1	True	False	not_detected	0.472782552118	0.978548584168	testable
+Cre02.g144700	CrPTB5	PTA / PTB / PHT / PTC	figure3	16	M09	False	False	GL	dof	True	False	not_detected	-0.705103497551	0.543972352601	testable
+Cre02.g144700	CrPTB5	PTA / PTB / PHT / PTC	figure3	16	M09	False	False	GL	psr1	True	True	negative	-3.28227774022	1.65746958203e-10	testable
+Cre02.g144700	CrPTB5	PTA / PTB / PHT / PTC	figure3	16	M09	False	False	IL	dof	True	False	not_detected	-2.72936593967	0.185288603921	testable
+Cre02.g144700	CrPTB5	PTA / PTB / PHT / PTC	figure3	16	M09	False	False	IL	psr1	True	True	negative	-3.75506029234	0.00290527482863	testable
+Cre16.g676757	CrPTB8	PTA / PTB / PHT / PTC	figure3	17	M09	False	False	B	dof	True	False	not_detected	1.56646393595	0.084456769295	testable
+Cre16.g676757	CrPTB8	PTA / PTB / PHT / PTC	figure3	17	M09	False	False	B	psr1	True	False	not_detected	0.673510952182	0.96637554741	testable
+Cre16.g676757	CrPTB8	PTA / PTB / PHT / PTC	figure3	17	M09	False	False	GL	dof	True	False	not_detected	0.0755910197374	0.942040846818	testable
+Cre16.g676757	CrPTB8	PTA / PTB / PHT / PTC	figure3	17	M09	False	False	GL	psr1	True	False	not_detected	-1.54947697746	0.050308095999	testable
+Cre16.g676757	CrPTB8	PTA / PTB / PHT / PTC	figure3	17	M09	False	False	IL	dof	True	False	not_detected	-1.49087291622	0.217467042923	testable
+Cre16.g676757	CrPTB8	PTA / PTB / PHT / PTC	figure3	17	M09	False	False	IL	psr1	True	False	not_detected	-2.22298792964	0.49399610619	testable
+Cre06.g278190	CrSF1-PHOD	MPA / MPC / PAP / PHO / NTP	figure3	18	M09	False	False	B	dof	True	False	not_detected	-3.27275253727	0.0616453983653	testable
+Cre06.g278190	CrSF1-PHOD	MPA / MPC / PAP / PHO / NTP	figure3	18	M09	False	False	B	psr1	True	False	not_detected	-0.395362750726	0.953093529551	testable
+Cre06.g278190	CrSF1-PHOD	MPA / MPC / PAP / PHO / NTP	figure3	18	M09	False	False	GL	dof	True	False	not_detected	-0.0737628419835	0.974834164891	testable
+Cre06.g278190	CrSF1-PHOD	MPA / MPC / PAP / PHO / NTP	figure3	18	M09	False	False	GL	psr1	True	False	not_detected	-0.761336223745	0.0744401336791	testable
+Cre06.g278190	CrSF1-PHOD	MPA / MPC / PAP / PHO / NTP	figure3	18	M09	False	False	IL	dof	True	False	not_detected	3.19898969528	0.160182375466	testable
+Cre06.g278190	CrSF1-PHOD	MPA / MPC / PAP / PHO / NTP	figure3	18	M09	False	False	IL	psr1	True	False	not_detected	-0.365973473019	0.900141833121	testable
+Cre02.g114500	CrSPX-RING	PSR / SPX / VIP	figure3	19	M09	False	False	B	dof	True	False	not_detected	0.0927729464767	0.935573238607	testable
+Cre02.g114500	CrSPX-RING	PSR / SPX / VIP	figure3	19	M09	False	False	B	psr1	True	False	not_detected	-0.353447332024	0.96637554741	testable
+Cre02.g114500	CrSPX-RING	PSR / SPX / VIP	figure3	19	M09	False	False	GL	dof	True	True	negative	-0.899624782737	9.09420598402e-05	testable
+Cre02.g114500	CrSPX-RING	PSR / SPX / VIP	figure3	19	M09	False	False	GL	psr1	True	True	negative	-1.46735616089	4.05000250606e-05	testable
+Cre02.g114500	CrSPX-RING	PSR / SPX / VIP	figure3	19	M09	False	False	IL	dof	True	False	not_detected	-0.992397729213	0.0557006158058	testable
+Cre02.g114500	CrSPX-RING	PSR / SPX / VIP	figure3	19	M09	False	False	IL	psr1	True	False	not_detected	-1.11390882887	0.547048026249	testable
+Cre16.g663600	CrPHT7	PTA / PTB / PHT / PTC	figure3	20	MO	False	False	B	dof	True	False	not_detected	-0.336947107893	0.745406214559	testable
+Cre16.g663600	CrPHT7	PTA / PTB / PHT / PTC	figure3	20	MO	False	False	B	psr1	True	False	not_detected	0.223049914932	0.996453527394	testable
+Cre16.g663600	CrPHT7	PTA / PTB / PHT / PTC	figure3	20	MO	False	False	GL	dof	True	False	not_detected	0.560018908131	0.189810390737	testable
+Cre16.g663600	CrPHT7	PTA / PTB / PHT / PTC	figure3	20	MO	False	False	GL	psr1	True	False	not_detected	0.159437550406	0.829516052937	testable
+Cre16.g663600	CrPHT7	PTA / PTB / PHT / PTC	figure3	20	MO	False	False	IL	dof	True	False	not_detected	0.896966016023	0.33226740986	testable
+Cre16.g663600	CrPHT7	PTA / PTB / PHT / PTC	figure3	20	MO	False	False	IL	psr1	True	False	not_detected	-0.0636123645261	0.990126797531	testable
+Cre07.g325950	CrSPX1	PSR / SPX / VIP	figure3	21	MO	False	False	B	dof	True	False	not_detected	-1.53622738766	0.0809365799138	testable
+Cre07.g325950	CrSPX1	PSR / SPX / VIP	figure3	21	MO	False	False	B	psr1	True	False	not_detected	0.445606214433	0.971739729315	testable
+Cre07.g325950	CrSPX1	PSR / SPX / VIP	figure3	21	MO	False	False	GL	dof	True	False	not_detected	-0.044657101794	0.969462244519	testable
+Cre07.g325950	CrSPX1	PSR / SPX / VIP	figure3	21	MO	False	False	GL	psr1	True	False	not_detected	-0.267768552651	0.724447696175	testable
+Cre07.g325950	CrSPX1	PSR / SPX / VIP	figure3	21	MO	False	False	IL	dof	True	False	not_detected	1.49157028586	0.208009441309	testable
+Cre07.g325950	CrSPX1	PSR / SPX / VIP	figure3	21	MO	False	False	IL	psr1	True	False	not_detected	-0.713374767083	0.845780460315	testable

@@ -1,0 +1,35 @@
+{
+  "seed": 20261102,
+  "hours": [
+    0,
+    3,
+    6,
+    12,
+    24
+  ],
+  "folds": 3,
+  "strong_z_for_covariance_candidates": 3.0,
+  "data_driven_components": 3,
+  "grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.6,
+    3.2,
+    6.4,
+    12.8,
+    25.6,
+    51.2
+  ],
+  "lfsr_threshold": 0.05,
+  "numerical_zero_tolerance": 1e-08,
+  "practical_effect_margin": 0.5849625007211562,
+  "focal_genes": {
+    "DOF": "Cre12.g521150",
+    "PSR1": "Cre12.g495100"
+  },
+  "primary_estimate": "coefficient_lfc (unshrunk cell-means coefficient contrast)",
+  "posterior_interpretation": "empirical-Bayes model-conditional; not direct binding, biological replication or new frequentist FDR"
+}

@@ -1,0 +1,22 @@
+gene	symbol	reference_status	new_status	any_direct_DEG	hard_module	max_membership	core	display_module	module	membership_class	label	focal	focal_order
+Cre06.g251650	PTC1	scanned	MO	True			False	MO	MO	not_clustered	CrPTC1	True	0.0
+Cre12.g489400	PTB7	scanned	Mfuzz_input	True	WT_M09	0.439076249138	True	M09	M09	core	CrPTB7	True	1.0
+Cre07.g325741	PTB2	scanned	Mfuzz_input	True	WT_M09	0.417047370027	True	M09	M09	core	CrPTB2	True	2.0
+Cre08.g359300	PHO1	scanned	Mfuzz_input	True	WT_M09	0.433029702269	True	M09	M09	core	CrPHO1	True	3.0
+Cre02.g075050	PTA1	scanned	Mfuzz_input	True	WT_M01	0.362309454425	False	M01N	M01	noncore	CrPTA1	False	99.0
+Cre12.g491600	PTB1	scanned	Mfuzz_input	True	WT_M01	0.416398171518	True	M01	M01	core	CrPTB1	False	99.0
+Cre16.g686750	PTA3	scanned	Mfuzz_input	True	WT_M04	0.614808134548	True	M04	M04	core	CrPTA3	False	99.0
+Cre03.g172300	MPC5	scanned	Mfuzz_input	True	WT_M06	0.533507629967	True	M06	M06	core	CrMPC5	False	99.0
+Cre03.g187050	PHT3	scanned	Mfuzz_input	True	WT_M06	0.232496260652	False	M06N	M06	noncore	CrPHT3	False	99.0
+Cre02.g144750	PTB4	scanned	Mfuzz_input	True	WT_M08	0.460591211245	True	M08	M08	core	CrPTB4	False	99.0
+Cre12.g510250	VTC1	scanned	Mfuzz_input	True	WT_M08	0.420262202325	True	M08	M08	core	CrVTC1	False	99.0
+Cre09.g402775	VTC4	scanned	Mfuzz_input	True	WT_M08	0.428420651089	True	M08	M08	core	CrVTC4	False	99.0
+Cre09.g402812	VTCL3	scanned	Mfuzz_input	True	WT_M08	0.566011385426	True	M08	M08	core	CrVTCL3	False	99.0
+Cre16.g672250	MPA13	scanned	Mfuzz_input	True	WT_M09	0.478633789764	True	M09	M09	core	CrMPA13	False	99.0
+Cre04.g216700	PHOX	scanned	Mfuzz_input	True	WT_M09	0.278208703627	False	M09N	M09	noncore	CrPHOX	False	99.0
+Cre02.g144700	PTB5	scanned	Mfuzz_input	True	WT_M09	0.682443862019	True	M09	M09	core	CrPTB5	False	99.0
+Cre16.g676757	PTB8	scanned	Mfuzz_input	True	WT_M09	0.569562877112	True	M09	M09	core	CrPTB8	False	99.0
+Cre06.g278190	SF1-PHOD	scanned	Mfuzz_input	True	WT_M09	0.639194809893	True	M09	M09	core	CrSF1-PHOD	False	99.0
+Cre02.g114500	SPX-RING	scanned	Mfuzz_input	True	WT_M09	0.675767563545	True	M09	M09	core	CrSPX-RING	False	99.0
+Cre16.g663600	PHT7	scanned	MO	True			False	MO	MO	not_clustered	CrPHT7	False	99.0
+Cre07.g325950	SPX1	scanned	MO	True			False	MO	MO	not_clustered	CrSPX1	False	99.0

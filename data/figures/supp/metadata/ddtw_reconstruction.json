@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "n_subclusters": 33,
+  "n_genes": 2234,
+  "all_archived_labels_reproduced": true,
+  "max_absolute_score_error": 2.2343238370581275e-15,
+  "thresholds": {
+    "shape": 0.15,
+    "span": 0.15,
+    "phase": 0.25
+  },
+  "grid_points": 100,
+  "observed_time_points": [
+    0.0,
+    3.0,
+    6.0,
+    12.0,
+    24.0
+  ],
+  "interpolation": "natural cubic spline",
+  "derivative": "central finite difference",
+  "warping_window": null,
+  "backtrack_tie_order": [
+    "up",
+    "left",
+    "diagonal"
+  ],
+  "examples_in_display_order": [
+    "WT_M09_S06",
+    "WT_M09_S07",
+    "WT_M09_S02",
+    "WT_M09_S05"
+  ],
+  "example_selection": "Four user-approved real subgroups of the same M09 WT parent: conserved, phase-shifted, primarily shape-diverged, and joint shape/phase exceedance. Illustrative selections after inspecting the scores, not a validation sample.",
+  "max_span_score": 0.0844461718948924,
+  "n_span_above_threshold": 0,
+  "no_clustering_refit": true,
+  "no_new_labels": true,
+  "local_selection_source": "fate/c_selection.tsv",
+  "local_selection_rule": "Kwon minimum over k=2..8; no local gene-split validation computed"
+}

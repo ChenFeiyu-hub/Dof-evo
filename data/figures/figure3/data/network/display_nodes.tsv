@@ -1,0 +1,356 @@
+gene	symbol	is_tf	tf_family	label	is_anchor	is_focal	eligible_both	anchor_status	new_status	any_direct_DEG	hard_module	max_membership	core	display_module	module	membership_class	x	y	anchor_angle	display_degree	full_screen_degree
+Cre01.g004800		False		Cre01.g004800	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.423106593092	True	M01	M01	core	0.819286885068	-0.034190641341		2	2
+Cre01.g005200		False		Cre01.g005200	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.0709357179735	-0.691763678601		2	2
+Cre01.g005500	VTCL1	False		VTCL1	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.415415013002	0.909631995355	-4.28398998217	13	36
+Cre01.g008891		False		Cre01.g008891	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.794895909243	-0.201346699671		1	1
+Cre01.g011300	SCLP50	False		SCLP50	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.030622092171	-0.18274037549		8	8
+Cre01.g015150		False		Cre01.g015150	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.28766691243	0.175		3	3
+Cre01.g016900		False		Cre01.g016900	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.323325391221	-0.0479068494201		3	3
+Cre01.g017850		False		Cre01.g017850	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.624871856329	0.530975670976		1	1
+Cre01.g025100		False		Cre01.g025100	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.410676348444	0.709749911468		1	1
+Cre01.g025808	OPR122	False		OPR122	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.616673393748	0.54047564741		1	1
+Cre01.g027100	IMP2	False		IMP2	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.119736794275	0.175		3	3
+Cre01.g027550		False		Cre01.g027550	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.233734811319	-0.785982212253		1	1
+Cre01.g029950		False		Cre01.g029950	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.22348184612	0.175		4	4
+Cre01.g030500		False		Cre01.g030500	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.74432010189	True	M03	M03	core	-0.54002393119	0.617069002416		2	2
+Cre01.g034350		True	MYB	Cre01.g034350	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.619176852784	True	M09	M09	core	-0.00553170436639	-0.119904098092		5	5
+Cre01.g036950	CBA1	False		CBA1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.739920680147	True	M06	M06	core	0.058726801802	0.161330597131		3	3
+Cre01.g038550	SQD2	False		SQD2	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.38317442546	False	M08N	M08	noncore	0.0687141707977	0.64067991601		6	6
+Cre01.g038750	MOT7	False		MOT7	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0914203490641	0.814887918537		1	1
+Cre01.g041050	AOC6	False		AOC6	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0354153379923	-0.133040224953		5	5
+Cre01.g044350		False		Cre01.g044350	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.547215594761	True	M09	M09	core	0.183045136285	-0.135604507228		6	6
+Cre01.g050316		False		Cre01.g050316	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.380549073177	False	M08N	M08	noncore	-0.159011900166	-0.0736092183803		6	6
+Cre01.g052650	VIP2	False		VIP2	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.540640817456	0.841253532831	0.999597662506	6	49
+Cre01.g068377		False		Cre01.g068377	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M02	0.354077712383	False	M02N	M02	noncore	-0.792738349624	-0.209680492739		1	1
+Cre01.g800046		False		Cre01.g800046	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.670022253357	-0.0499271501373		3	3
+Cre01.g800049		False		Cre01.g800049	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.0727172209097	0.816769371232		1	1
+Cre02.g075050	PTA1	False		PTA1	True	False	True	association_detected	Mfuzz_input	True	WT_M01	0.362309454425	False	M01N	M01	noncore	0.959492973614	0.281732556841	0.285599332145	28	330
+Cre02.g075400		False		Cre02.g075400	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.378387809771	False	M09N	M09	noncore	-0.155288086126	-0.16249192523		7	7
+Cre02.g076250	EFG1	False		EFG1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.56172068933	True	M01	M01	core	0.617028273264	0.147918272551		2	2
+Cre02.g080900	PRX4	False		PRX4	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.548700590863	0.609366606885		2	2
+Cre02.g081050	FAP24	False		FAP24	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.225714767752	0.175		4	4
+Cre02.g082750	PSBX1	False		PSBX1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.515518182981	True	M08	M08	core	0.0805423344154	-0.0252708968745		8	8
+Cre02.g087350		False		Cre02.g087350	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.525149641101	True	M09	M09	core	-0.740058303455	0.353148279746		1	1
+Cre02.g087850		False		Cre02.g087850	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.620138474771	True	M01	M01	core	0.442006672372	-0.3140718477		2	2
+Cre02.g088950		False		Cre02.g088950	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.128053079648	0.649326491932		6	6
+Cre02.g093950		False		Cre02.g093950	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.818878526385	-0.0428714243467		1	1
+Cre02.g095076		False		Cre02.g095076	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.273118390654	False	M01N	M01	noncore	0.795793934897	0.197767573636		1	1
+Cre02.g095141		False		Cre02.g095141	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.302075023764	False	M08N	M08	noncore	-0.125078165897	0.36446725584		5	5
+Cre02.g095150		False		Cre02.g095150	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.390962646855	False	M08N	M08	noncore	0.0134746808121	0.207362542014		6	6
+Cre02.g095400	BRIX1	False		BRIX1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0175601990704	-0.295339469887		3	3
+Cre02.g096000		False		Cre02.g096000	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.499834770624	True	M09	M09	core	0.116110782586	-0.429394333395		3	3
+Cre02.g099500	CVL1	False		CVL1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.40507373429	True	M03	M03	core	-0.0588974477112	0.699004389609		2	2
+Cre02.g101500	MRS1	False		MRS1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M05	0.214235736382	False	M05N	M05	noncore	0.206755306565	0.793506296892		1	1
+Cre02.g105150		False		Cre02.g105150	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.790685517646	True	M03	M03	core	-0.327760229216	0.751647012995		2	2
+Cre02.g105350		False		Cre02.g105350	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.575402350053	-0.584219252981		2	2
+Cre02.g106500	DIPP1	False		DIPP1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.49254838736	-0.376138874829		2	2
+Cre02.g107950		False		Cre02.g107950	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.18358808118	0.352732426786		5	5
+Cre02.g110150		True	SBP	Cre02.g110150	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.467920571966	True	M03	M03	core	0.178403492555	0.800357541255		1	1
+Cre02.g111000	RRA1	False		RRA1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.653340304213	0.495526434098		3	3
+Cre02.g111150		False		Cre02.g111150	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0422873281218	-0.0384445447098		6	6
+Cre02.g111650	SPX2	False		SPX2	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.281732556841	0.959492973614	1.28519699465	21	467
+Cre02.g114500	SPX-RING	False		SPX-RING	True	False	True	association_detected	Mfuzz_input	True	WT_M09	0.675767563545	True	M09	M09	core	6.12323399574e-17	1	1.57079632679	52	340
+Cre02.g116600		False		Cre02.g116600	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.27222433684	0.773494609181		3	3
+Cre02.g120250	STT7	False		STT7	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.397303638136	False	M03N	M03	noncore	0.0571663645459	0.76042035137		3	3
+Cre02.g144600	PTB9	False		PTB9	True	False	False	fails_expression_filter	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.142314838273	-0.989821441881	-1.42799666072	0	0
+Cre02.g144650	PTB12	False		PTB12	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	6.12323399574e-17	-1	-1.57079632679	32	230
+Cre02.g144700	PTB5	False		PTB5	True	False	True	association_detected	Mfuzz_input	True	WT_M09	0.682443862019	True	M09	M09	core	0.654860733945	-0.755749574354	-0.856797996434	44	137
+Cre02.g144750	PTB4	False		PTB4	True	False	True	association_detected	Mfuzz_input	True	WT_M08	0.460591211245	True	M08	M08	core	0.755749574354	-0.654860733945	-0.713998330361	17	239
+Cre02.g145500		False		Cre02.g145500	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.230825538092	-0.055		3	3
+Cre02.g146600	AP4M4	False		AP4M4	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.0690377490916	0.817088605477		1	1
+Cre02.g800208		False		Cre02.g800208	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.09952316493	0.813938044106		5	5
+Cre03.g144827	MIA40	False		MIA40	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.495452871461	True	M04	M04	core	-0.00643241445775	-0.412045678208		2	2
+Cre03.g145727		False		Cre03.g145727	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.477844608198	True	M04	M04	core	0.141568155928	0.239365798339		5	5
+Cre03.g146207	MPA1	False		MPA1	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.415415013002	-0.909631995355	-1.99919532501	13	318
+Cre03.g149450		False		Cre03.g149450	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.138391226029	-0.808237507518		2	2
+Cre03.g150200		False		Cre03.g150200	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.268962087594	0.666700480809		4	4
+Cre03.g152100	XRN2	False		XRN2	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.319866570193	False	M01N	M01	noncore	0.277578380963	-0.055		3	3
+Cre03.g158150		False		Cre03.g158150	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.705202910405	0.418436202015		1	1
+Cre03.g160550	MTP4	False		MTP4	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.034711141542	-0.18736973831		8	8
+Cre03.g164000	ANR1	False		ANR1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.397384281012	False	M01N	M01	noncore	0.619468103168	0.00980439099079		3	3
+Cre03.g170850	MMP19	False		MMP19	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.547252057895	True	M09	M09	core	-0.231338963059	-0.055		2	2
+Cre03.g172300	MPC5	False		MPC5	True	False	True	association_detected	Mfuzz_input	True	WT_M06	0.533507629967	True	M06	M06	core	-0.959492973614	-0.281732556841	-2.85599332145	30	1017
+Cre03.g175250	SQS1	False		SQS1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.451419034872	True	M06	M06	core	0.114992834557	0.268544287337		5	5
+Cre03.g178550		False		Cre03.g178550	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.489189908025	0.519954875982		3	3
+Cre03.g184400		False		Cre03.g184400	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.44189785223	0.690743286753		3	3
+Cre03.g185500	VIP1	False		VIP1	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.415415013002	0.909631995355	1.14239732858	24	168
+Cre03.g185950		True	C2H2	Cre03.g185950	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.433450895121	0.696074939585		1	1
+Cre03.g187050	PHT3	False		PHT3	True	False	True	association_detected	Mfuzz_input	True	WT_M06	0.232496260652	False	M06N	M06	noncore	0.654860733945	0.755749574354	0.856797996434	25	538
+Cre03.g189650		False		Cre03.g189650	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.526685638581	0.283595341224		3	3
+Cre03.g191600		False		Cre03.g191600	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.4562299569	0.505425146043		4	4
+Cre03.g194150		False		Cre03.g194150	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.486951018586	True	M01	M01	core	0.505414272775	-0.173860600431		2	2
+Cre03.g197000	POB8	False		POB8	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.771336716995	True	M01	M01	core	0.164319204423	-0.0836975479812		4	4
+Cre03.g197450		False		Cre03.g197450	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.305319229907	-0.566526695727		3	3
+Cre03.g199100		False		Cre03.g199100	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.131984267583	0.797605051961		5	5
+Cre03.g200250		False		Cre03.g200250	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.204025407521	False	M03N	M03	noncore	0.463899686615	0.676163501498		1	1
+Cre03.g203700		False		Cre03.g203700	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.850527053681	True	M01	M01	core	0.399587882442	-0.347288927631		2	2
+Cre03.g204100		False		Cre03.g204100	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.807056153365	-0.145121898124		1	1
+Cre03.g205750		False		Cre03.g205750	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M07	0.674260211443	True	M07	M07	core	-0.116574694933	0.700913229944		3	3
+Cre03.g211073		False		Cre03.g211073	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.100123724079	-0.813864386662		1	1
+Cre04.g214150	THI4	False		THI4	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.410510712339	True	M08	M08	core	-0.0722740813979	-0.238509676175		8	8
+Cre04.g216700	PHOX	False		PHOX	True	False	True	association_detected	Mfuzz_input	True	WT_M09	0.278208703627	False	M09N	M09	noncore	-0.909631995355	0.415415013002	-3.56999165181	43	358
+Cre04.g217946		False		Cre04.g217946	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.0697618139624	-0.461156527561		4	4
+Cre04.g217949		False		Cre04.g217949	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.583561556206	0.576069362246		2	2
+Cre04.g219100		False		Cre04.g219100	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.356324088137	0.639161921637		4	4
+Cre04.g224350	MOT55	False		MOT55	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.637701522313	-0.515496623111		2	2
+Cre04.g225200	FAP311	False		FAP311	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.762407251319	True	M09	M09	core	0.356096140636	-0.055		3	3
+Cre04.g225250		False		Cre04.g225250	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.146877110553	-0.22354273072		6	6
+Cre04.g228300		False		Cre04.g228300	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.794226780881	True	M09	M09	core	-0.0492128259366	-0.206937678963		10	10
+Cre04.g228950		False		Cre04.g228950	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.556526099283	True	M09	M09	core	-0.281176525554	-0.0503554669396		2	2
+Cre04.g229050		False		Cre04.g229050	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.430511984188	-0.697896433198		1	1
+Cre04.g231516		False		Cre04.g231516	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.819907851208	0.0122929055907		1	1
+Cre04.g800428		False		Cre04.g800428	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.316928285373	-0.055		3	3
+Cre04.g800484		False		Cre04.g800484	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.287716755224	0.175		3	3
+Cre05.g232050		False		Cre05.g232050	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.694172934296	-0.436490477893		1	1
+Cre05.g232200	NDA3	False		NDA3	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.170445010798	-0.802090081159		1	1
+Cre05.g232450		False		Cre05.g232450	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.743514558853	True	M08	M08	core	0.187336559905	0.798313856402		2	2
+Cre05.g235600		False		Cre05.g235600	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	-0.699887122895	0.427268083532		1	1
+Cre05.g239850	PHOD	False		PHOD	True	False	False	fails_expression_filter	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.959492973614	0.281732556841	-3.42719198573	0	0
+Cre05.g244950		False		Cre05.g244950	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.508150029381	True	M06	M06	core	-0.0338755730053	0.412469178901		5	5
+Cre05.g800516		False		Cre05.g800516	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.206823384787	0.679083167084		3	3
+Cre05.g800570		False		Cre05.g800570	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.807174279397	-0.0509611852137		1	1
+Cre06.g251400	MME6	False		MME6	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.553375909514	-0.60512403916		1	1
+Cre06.g251650	PTC1	False		PTC1	True	False	True	association_detected	MO	True			False	MO	MO	not_clustered	-0.281732556841	-0.959492973614	-1.85639565894	8	148
+Cre06.g251716		False		Cre06.g251716	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.819835977359	-0.016400311824		1	1
+Cre06.g252350	CGL70	False		CGL70	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.53898849906	0.137324701217		2	2
+Cre06.g257900		False		Cre06.g257900	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.210761177838	0.576509908		3	3
+Cre06.g259650	PAP6	False		PAP6	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-1	-1.22464679915e-16	-3.14159265359	16	287
+Cre06.g263950		False		Cre06.g263950	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.0188810237176	-0.0465899129229		9	9
+Cre06.g264000		False		Cre06.g264000	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.017495768155	0.819813331251		2	2
+Cre06.g267200	NUO21	False		NUO21	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.427183629272	True	M08	M08	core	0.560204790322	0.598807642654		2	2
+Cre06.g267250		False		Cre06.g267250	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.0554599042219	-0.192397287788		8	8
+Cre06.g274550		False		Cre06.g274550	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	-0.212249926244	-0.0704686213922		2	2
+Cre06.g276700		False		Cre06.g276700	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.345369046432	0.682834889735		3	3
+Cre06.g278138	OPR119	False		OPR119	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0827947662356	0.259190716571		4	4
+Cre06.g278166		False		Cre06.g278166	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.218126103204	0.776628361208		2	2
+Cre06.g278182		False		Cre06.g278182	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.189247005107	0.783450365167		2	2
+Cre06.g278190	SF1-PHOD	False		SF1-PHOD	True	False	True	association_detected	Mfuzz_input	True	WT_M09	0.639194809893	True	M09	M09	core	-0.841253532831	0.540640817456	-3.71279131788	9	397
+Cre06.g278204		False		Cre06.g278204	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.11754914216	0.803184263344		2	2
+Cre06.g278213	LHCA6	False		LHCA6	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.553655975757	True	M08	M08	core	-0.177228329469	0.634729582485		3	3
+Cre06.g280750		False		Cre06.g280750	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.803141945981	-0.165417697378		1	1
+Cre06.g291550		False		Cre06.g291550	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.472476819833	True	M08	M08	core	-0.395130525864	0.513872346839		7	7
+Cre06.g293150		False		Cre06.g293150	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.557184885014	True	M09	M09	core	-0.076697968751	0.0421691107851		12	12
+Cre06.g295650		False		Cre06.g295650	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.330670542322	-0.750371236416		1	1
+Cre06.g297200	FAP108	False		FAP108	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.484311477679	True	M01	M01	core	0.465967465421	-0.434975326214		2	2
+Cre06.g299350	FBB15	False		FBB15	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.167204190425	-0.802771921971		3	3
+Cre06.g307600		False		Cre06.g307600	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.538093035454	0.618753493078		2	2
+Cre06.g309600		False		Cre06.g309600	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.325452796458	-0.265276773093		8	8
+Cre06.g800753		False		Cre06.g800753	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.193552970369	-0.207165076879		4	4
+Cre07.g313100		False		Cre07.g313100	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.543521832225	True	M09	M09	core	0.0487207374531	-0.232600860485		9	9
+Cre07.g314900		False		Cre07.g314900	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.645563826245	True	M01	M01	core	-0.0452148000437	-0.315085064557		3	3
+Cre07.g315050	GGH1	False		GGH1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.331638397593	False	M08N	M08	noncore	-0.327892254804	0.589110991572		6	6
+Cre07.g319500		False		Cre07.g319500	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.553773333937	0.0461101866661		2	2
+Cre07.g321350		False		Cre07.g321350	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.169410451699	0.175		9	9
+Cre07.g324150		False		Cre07.g324150	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.238338789357	0.208092741568		6	6
+Cre07.g325740	PTB3	False		PTB3	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.841253532831	-0.540640817456	-0.571198664289	37	103
+Cre07.g325741	PTB2	False		PTB2	True	False	True	association_detected	Mfuzz_input	True	WT_M09	0.417047370027	True	M09	M09	core	0.909631995355	-0.415415013002	-0.428398998217	55	221
+Cre07.g325748		False		Cre07.g325748	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.237342366456	0.784900376535		1	1
+Cre07.g325950	SPX1	False		SPX1	True	False	True	association_detected	MO	True			False	MO	MO	not_clustered	0.142314838273	0.989821441881	1.42799666072	19	444
+Cre07.g327150		False		Cre07.g327150	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.389120612094	False	M08N	M08	noncore	0.819934385682	0.0103731951051		1	1
+Cre07.g327200		False		Cre07.g327200	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.256456333138	0.45799071581		5	5
+Cre07.g328700		False		Cre07.g328700	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.258474822678	0.670200200568		2	2
+Cre07.g330750		False		Cre07.g330750	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M07	0.896347293186	True	M07	M07	core	-0.38129050933	-0.346368061004		4	4
+Cre07.g331000		False		Cre07.g331000	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.518407912954	-0.635337104053		1	1
+Cre07.g331350		False		Cre07.g331350	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.72681044433	True	M09	M09	core	-0.0463525463418	-0.234324447558		9	9
+Cre07.g334900		False		Cre07.g334900	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.395718300524	0.0562211625478		3	3
+Cre07.g336950	PHOA2	False		PHOA2	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.556220766975	True	M08	M08	core	-0.282847839893	0.249790298198		7	7
+Cre07.g339150	CPN60B2	False		CPN60B2	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M05	0.561235642821	True	M05	M05	core	-0.0470651489359	-0.380485992883		2	2
+Cre07.g339600		False		Cre07.g339600	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.534381305307	True	M03	M03	core	-0.500176262036	0.649787432085		2	2
+Cre07.g342100		False		Cre07.g342100	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.778312859496	-0.160027843751		1	1
+Cre07.g342900		False		Cre07.g342900	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.144877323817	0.756710950005		2	2
+Cre07.g345200	PPX	False		PPX	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.755749574354	0.654860733945	-3.85559098395	3	3
+Cre07.g348250		False		Cre07.g348250	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.844796963323	True	M01	M01	core	-0.0915855398309	-0.29071803431		3	3
+Cre07.g349700		False		Cre07.g349700	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.200730050653	0.710066505518		3	3
+Cre07.g354150		False		Cre07.g354150	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.048953055279	-0.122096194797		7	7
+Cre07.g800811		False		Cre07.g800811	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.790101245062	0.219408346585		2	2
+Cre08.g358557		False		Cre08.g358557	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.341393168265	False	M08N	M08	noncore	-0.385678795615	0.215347228146		5	5
+Cre08.g359300	PHO1	False		PHO1	True	False	True	association_detected	Mfuzz_input	True	WT_M09	0.433029702269	True	M09	M09	core	-0.989821441881	0.142314838273	-3.28439231966	43	289
+Cre08.g364100		False		Cre08.g364100	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.431394950191	0.69735098548		3	3
+Cre08.g364751		False		Cre08.g364751	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.32408998509	False	M08N	M08	noncore	0.580750965481	-0.578902682748		1	1
+Cre08.g368400	NTR1	False		NTR1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.644839139859	-0.0916831742809		3	3
+Cre08.g373300		False		Cre08.g373300	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0823377977668	0.647130450023		2	2
+Cre08.g378550	NUOP4	False		NUOP4	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.312508153401	0.215050995431		4	4
+Cre08.g380850		False		Cre08.g380850	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0979940036659	0.387393871648		5	5
+Cre08.g800907		False		Cre08.g800907	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.49047515896	True	M08	M08	core	-0.268723543681	0.193283944684		8	8
+Cre09.g386650	ANT1	False		ANT1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.342757216371	False	M08N	M08	noncore	0.0944364183755	0.175		3	3
+Cre09.g386750	HSP90A	False		HSP90A	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M05	0.421105958695	True	M05	M05	core	0.814047267579	-0.0986257884454		1	1
+Cre09.g387000	CGL34	False		CGL34	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.766950579003	True	M01	M01	core	0.565808201715	-0.055278652092		3	3
+Cre09.g387100	PTST1	False		PTST1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.44534444536	True	M09	M09	core	0.0479868273483	0.268864217041		5	5
+Cre09.g387356		False		Cre09.g387356	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.601440273154	0.557377428525		1	1
+Cre09.g387949		False		Cre09.g387949	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	-0.723016934359	0.386841715214		1	1
+Cre09.g388689		False		Cre09.g388689	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.765570982769	-0.293770438169		1	1
+Cre09.g388875		False		Cre09.g388875	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0700642289566	-0.817001226328		1	1
+Cre09.g391023		False		Cre09.g391023	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.344788562562	0.56323990453		5	5
+Cre09.g391901		False		Cre09.g391901	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.190058241034	-0.797670273368		1	1
+Cre09.g394991		False		Cre09.g394991	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.341882727251	-0.24856559602		4	4
+Cre09.g395732		False		Cre09.g395732	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.348576903293	False	M09N	M09	noncore	0.294378899	-0.374416420706		2	2
+Cre09.g395880	OPR11	False		OPR11	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.51132694114	True	M01	M01	core	-0.768592891995	-0.285770828417		1	1
+Cre09.g396289		False		Cre09.g396289	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.533497617333	0.45209286897		6	6
+Cre09.g396624		False		Cre09.g396624	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.669822541635	-0.456815052653		2	2
+Cre09.g398900	CWP1	False		CWP1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.674099182552	True	M08	M08	core	-0.281453173106	0.753301302749		4	4
+Cre09.g400300		False		Cre09.g400300	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.200448151626	False	M03N	M03	noncore	0.636316226411	0.517205626425		1	1
+Cre09.g400590		False		Cre09.g400590	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.515094386518	True	M01	M01	core	0.614481976181	-0.0456464818378		3	3
+Cre09.g402775	VTC4	False		VTC4	True	False	True	association_detected	Mfuzz_input	True	WT_M08	0.428420651089	True	M08	M08	core	-0.540640817456	0.841253532831	-4.1411903161	46	256
+Cre09.g402812	VTCL3	False		VTCL3	True	False	True	association_detected	Mfuzz_input	True	WT_M08	0.566011385426	True	M08	M08	core	-0.142314838273	0.989821441881	-4.56958931431	77	742
+Cre09.g404900		False		Cre09.g404900	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.00352241180693	-0.168422190571		8	8
+Cre09.g405650		False		Cre09.g405650	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.412167712493	True	M08	M08	core	-0.262624397721	0.55966505286		3	3
+Cre09.g407100	MRPS5	False		MRPS5	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.642559808185	True	M06	M06	core	-0.19467637607	-0.121163074739		4	4
+Cre09.g414000		False		Cre09.g414000	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0646576246729	0.298774450336		4	4
+Cre09.g415800		False		Cre09.g415800	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.63989122151	True	M01	M01	core	0.735371379836	0.362807019941		1	1
+Cre09.g801070		False		Cre09.g801070	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.0846963193229	0.358762956406		6	6
+Cre10.g418400		False		Cre10.g418400	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.490542186077	0.395208845346		2	2
+Cre10.g418450		False		Cre10.g418450	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.586100788642	0.101912530052		2	2
+Cre10.g420550	CTPA1	False		CTPA1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.27265102886	False	M06N	M06	noncore	0.287254485567	0.761234673893		2	2
+Cre10.g424900		False		Cre10.g424900	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.234068352049	-0.278141773266		5	5
+Cre10.g428650		False		Cre10.g428650	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.492989294862	0.179013799588		2	2
+Cre10.g431250		False		Cre10.g431250	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.351109177766	False	M01N	M01	noncore	-0.132852607838	-0.809166351618		1	1
+Cre10.g431800	ARS5	False		ARS5	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0719034784555	0.767118362059		3	3
+Cre10.g433350		True	SBP	Cre10.g433350	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.81579655779	0.0829215068462		2	2
+Cre10.g438100		False		Cre10.g438100	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.324186756273	False	M04N	M04	noncore	-0.0288643828888	0.301626402342		4	4
+Cre10.g439900	HSP70G	False		HSP70G	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.252790574338	-0.780062129273		1	1
+Cre10.g441550		False		Cre10.g441550	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.354307552457	-0.206252603422		3	3
+Cre10.g444750		False		Cre10.g444750	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.489588078999	0.431143579402		5	5
+Cre10.g450400	NUO5	False		NUO5	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.377539892765	False	M08N	M08	noncore	0.193220162229	-0.796910264025		2	2
+Cre10.g452750		False		Cre10.g452750	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.384146596112	False	M09N	M09	noncore	-0.0689800695538	-0.00558020521049		7	7
+Cre10.g459500	NGB1	False		NGB1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.785782006924	True	M01	M01	core	0.617861446643	-0.133275958588		3	3
+Cre10.g459900	PFH4	False		PFH4	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.113616136733	-0.812090742143		3	3
+Cre10.g461500		False		VTCL2	True	False	False	absent_from_common_expression							Outside	not_clustered	-0.281732556841	0.959492973614	-4.42678964824	0	0
+Cre10.g462300		False		Cre10.g462300	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.625624844553	0.160799237116		3	3
+Cre10.g464325		False		Cre10.g464325	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.670696113504	-0.47176977789		1	1
+Cre10.g466250	PRP20	False		PRP20	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M07	0.858746783346	True	M07	M07	core	-0.243993466484	-0.461347805472		3	3
+Cre11.g467572		False		Cre11.g467572	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.601945210977	True	M08	M08	core	0.156103454745	0.543402068054		4	4
+Cre11.g467597		False		Cre11.g467597	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.207885051934	0.793211072277		2	2
+Cre11.g467623		False		Cre11.g467623	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.310441384542	False	M09N	M09	noncore	0.112292499413	-0.055		4	4
+Cre11.g467634		False		Cre11.g467634	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.768555482562	0.285871422537		1	1
+Cre11.g467636		False		Cre11.g467636	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.787377094796	-0.228991944378		1	1
+Cre11.g467727		False		Cre11.g467727	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.47653280542	0.667320376849		1	1
+Cre11.g467767	NUO13	False		NUO13	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.359881240586	False	M08N	M08	noncore	-0.223078491424	-0.573054108795		3	3
+Cre11.g468500	MPA8	False		MPA8	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.654860733945	-0.755749574354	-2.28479465716	26	119
+Cre11.g476550		False		Cre11.g476550	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.574499522372	True	M04	M04	core	0.151486875364	-0.384027969291		2	2
+Cre11.g476700	MPA9	False		MPA9	True	False	False	fails_expression_filter	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.755749574354	-0.654860733945	-2.42759432323	0	0
+Cre11.g478750	FKB15B	False		FKB15B	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.319521571158	False	M09N	M09	noncore	0.00852758839064	0.273956403983		4	4
+Cre11.g479100		False		Cre11.g479100	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.482890825492	True	M01	M01	core	0.574080690091	0.199328159452		2	2
+Cre12.g483550	VPE1	False		VPE1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.818881157549	-0.0428211374406		1	1
+Cre12.g489400	PTB7	False		PTB7	True	False	True	association_detected	Mfuzz_input	True	WT_M09	0.439076249138	True	M09	M09	core	0.415415013002	-0.909631995355	-1.14239732858	17	50
+Cre12.g490200		False		Cre12.g490200	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.356782779665	0.738312974378		3	3
+Cre12.g490450		False		Cre12.g490450	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.219002549391	0.790213821292		2	2
+Cre12.g491600	PTB1	False		PTB1	True	False	True	association_detected	Mfuzz_input	True	WT_M01	0.416398171518	True	M01	M01	core	0.959492973614	-0.281732556841	-0.285599332145	21	537
+Cre12.g493404	PTBx	False		PTBx	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.142314838273	-0.989821441881	-1.71359599287	18	540
+Cre12.g494850	ADK3	False		ADK3	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M05	0.287140303596	False	M05N	M05	noncore	0.591129289125	0.258059086415		2	2
+Cre12.g495050	OPR51	False		OPR51	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.768142117173	0.286980291701		3	3
+Cre12.g495100	PSR1	True	G2-like	PSR1	True	True	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.24	0.06		68	506
+Cre12.g495450		False		Cre12.g495450	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.305281654035	False	M06N	M06	noncore	-0.0275498961574	-0.535127223088		3	3
+Cre12.g495800		False		Cre12.g495800	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.201670522869	0.598609184438		4	4
+Cre12.g495900		False		Cre12.g495900	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.194799247444	0.796525739192		2	2
+Cre12.g498100	EIF3E	False		EIF3E	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.371703560091	False	M04N	M04	noncore	0.139704615433	0.175		3	3
+Cre12.g498600	EEF1A1	False		EEF1A1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.588018030634	0.314173113704		2	2
+Cre12.g499000		False		Cre12.g499000	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.726968635136	True	M01	M01	core	0.419601573731	0.346071374138		2	2
+Cre12.g500200	MPA2	False		MPA2	True	False	False	fails_expression_filter	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.540640817456	-0.841253532831	-2.14199499108	0	0
+Cre12.g503250		False		Cre12.g503250	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.373325610834	False	M06N	M06	noncore	0.308379563369	0.480597416487		5	5
+Cre12.g505250	FAP288	False		FAP288	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.651645994415	0.497752446466		1	1
+Cre12.g510250	VTC1	False		VTC1	True	False	True	association_detected	Mfuzz_input	True	WT_M08	0.420262202325	True	M08	M08	core	-0.654860733945	0.755749574354	-3.99839065002	60	1039
+Cre12.g511400	PPR4	False		PPR4	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.49290581594	0.232261713736		2	2
+Cre12.g512950		False		Cre12.g512950	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.376463950871	False	M09N	M09	noncore	0.0886982026928	-0.227056231169		6	6
+Cre12.g513200	ENO1	False		ENO1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.491216997268	True	M08	M08	core	0.222197766958	0.537132598873		7	7
+Cre12.g514000	LAG1	False		LAG1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.0406784526329	-0.0591346567173		5	5
+Cre12.g514200		False		Cre12.g514200	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	-0.0533052750379	0.818265572814		2	2
+Cre12.g514800		False		Cre12.g514800	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.335468174607	False	M08N	M08	noncore	-0.644824549532	0.506558289164		1	1
+Cre12.g515550	VPS33	False		VPS33	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.400517337775	True	M08	M08	core	-0.301120683642	0.629875247252		4	4
+Cre12.g515750	NTP5	False		NTP5	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.989821441881	-0.142314838273	-2.99879298752	22	182
+Cre12.g519500	CAX1	False		CAX1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.614413570516	True	M09	M09	core	0.0483809950995	-0.152239890208		10	10
+Cre12.g521150	DOF	True	Dof	DOF	True	True	True	association_detected	Mfuzz_input	True	WT_M01	0.633870168901	True	M01	M01	core	-0.24	0.06		52	848
+Cre12.g522500		False		Cre12.g522500	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.817668211775	0.0617955941231		1	1
+Cre12.g528450	LASPO1	False		LASPO1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.15788676355	False	M04N	M04	noncore	-0.0700038340906	-0.498993397435		3	3
+Cre12.g534500		False		Cre12.g534500	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.224187556145	False	M08N	M08	noncore	-0.472662450767	0.379724715623		4	4
+Cre12.g537641	LPT1	False		LPT1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.613609827987	True	M04	M04	core	-0.0566087972858	-0.425209065849		2	2
+Cre12.g538500		False		Cre12.g538500	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.655597470702	True	M01	M01	core	0.513092189408	-0.224976836419		2	2
+Cre12.g543303	CGLD6	False		CGLD6	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.819519654428	0.0280630719266		1	1
+Cre12.g550702	TEF13	False		TEF13	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	-0.203152422342	-0.267237950703		6	6
+Cre12.g555550		False		Cre12.g555550	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.54193880188	-0.147332870738		2	2
+Cre12.g558300		False		Cre12.g558300	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M02	0.574285364915	True	M02	M02	core	0.347648627288	-0.133026047049		3	3
+Cre12.g560800		False		Cre12.g560800	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.582342834357	True	M09	M09	core	0.182818488551	-0.275225201164		4	4
+Cre13.g568800	NUOB13	False		NUOB13	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.520246117394	0.633832767642		2	2
+Cre13.g571400		False		Cre13.g571400	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.33705362929	-0.055		3	3
+Cre13.g573400		False		Cre13.g573400	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.566966971454	True	M08	M08	core	-0.503375915692	0.467753402697		5	5
+Cre13.g574600		False		Cre13.g574600	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.521684097293	True	M01	M01	core	0.58443981411	-0.108762166141		3	3
+Cre13.g575500		False		Cre13.g575500	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.231765703681	0.619356335765		3	3
+Cre13.g578350	MPA11	False		MPA11	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.841253532831	-0.540640817456	-2.5703939893	15	40
+Cre13.g584700		False		Cre13.g584700	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.391225001649	False	M06N	M06	noncore	0.254129080581	0.592627739119		6	6
+Cre13.g585301	MGD1	False		MGD1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.720783150279	True	M01	M01	core	0.557624695255	0.374536402027		2	2
+Cre13.g587600		False		Cre13.g587600	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.179427864209	0.417761578731		6	6
+Cre13.g588800		False		Cre13.g588800	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.736941547283	True	M09	M09	core	-0.113059945138	-0.187131106614		9	9
+Cre13.g591550		False		Cre13.g591550	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.657967697025	True	M09	M09	core	0.0146351397028	0.0507583315392		9	9
+Cre13.g606900		False		Cre13.g606900	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.379742682373	False	M01N	M01	noncore	-0.819198925489	0.0362370042627		1	1
+Cre13.g607150		False		Cre13.g607150	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.321514706343	False	M09N	M09	noncore	0.0880619554431	0.233274306512		6	6
+Cre13.g801536		False		Cre13.g801536	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.362808684601	False	M08N	M08	noncore	-0.528885563718	0.394256535914		4	4
+Cre14.g609850		False		Cre14.g609850	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.33914869142	0.679615351965		4	4
+Cre14.g615750		False		Cre14.g615750	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.756435839825	-0.316551449575		1	1
+Cre14.g621650	MCT1	False		MCT1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.567760049439	True	M01	M01	core	0.67521549932	0.00687217437244		3	3
+Cre14.g623050		False		Cre14.g623050	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.669526430456	0.473428303886		1	1
+Cre14.g625450	VTE3	False		VTE3	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.140841512368	0.337637874783		5	5
+Cre14.g626900	PMM1	False		PMM1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.129990199407	-0.055		5	5
+Cre14.g627950		False		Cre14.g627950	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.170261284534	-0.465399310136		2	2
+Cre14.g628000	TMX1	False		TMX1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M05	0.621465845191	True	M05	M05	core	0.811302758996	0.119112691368		2	2
+Cre14.g631750		True	bZIP	Cre14.g631750	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.39625039664	False	M09N	M09	noncore	-0.223985940769	-0.055		2	2
+Cre15.g636100		False		Cre15.g636100	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.132367527795	-0.80924584496		2	2
+Cre15.g639150	MDM38	False		MDM38	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.510947659793	0.361604528461		4	4
+Cre16.g648300	PHT6	False		PHT6	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.755749574354	0.654860733945	0.713998330361	7	16
+Cre16.g648800		False		Cre16.g648800	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.548145477361	True	M08	M08	core	-0.337923261853	0.747133099989		4	4
+Cre16.g649000		False		Cre16.g649000	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.458081661075	0.301403298655		3	3
+Cre16.g649800	PPR3	False		PPR3	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.279297554092	-0.055		3	3
+Cre16.g655200	PTB6	False		PTB6	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.540640817456	-0.841253532831	-0.999597662506	2	2
+Cre16.g657300		False		Cre16.g657300	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.438609587067	True	M06	M06	core	0.382423288031	0.577782834901		5	5
+Cre16.g660390		False		Cre16.g660390	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.505283482604	0.592043666773		3	3
+Cre16.g661550		False		Cre16.g661550	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.811573049458	-0.11725692045		1	1
+Cre16.g663600	PHT7	False		PHT7	True	False	True	association_detected	MO	True			False	MO	MO	not_clustered	0.841253532831	0.540640817456	0.571198664289	23	416
+Cre16.g665400	SMP9	False		SMP9	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.105801549315	0.369231983915		6	6
+Cre16.g668451		False		Cre16.g668451	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.276148963093	-0.055		3	3
+Cre16.g671400	ARS1	False		ARS1	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.647871860804	True	M09	M09	core	0.211442946028	0.165803178376		4	4
+Cre16.g672250	MPA13	False		MPA13	True	False	False	fails_expression_filter	Mfuzz_input	True	WT_M09	0.478633789764	True	M09	M09	core	-0.909631995355	-0.415415013002	-2.71319365537	0	0
+Cre16.g672497		False		Cre16.g672497	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.199866924201	-0.313612210467		5	5
+Cre16.g672650		False		Cre16.g672650	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.260961757553	False	M01N	M01	noncore	0.627331658408	0.211556353348		2	2
+Cre16.g674900		False		Cre16.g674900	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.0490588612012	-0.00263261035126		8	8
+Cre16.g675300	PHT8	False		PHT8	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.909631995355	0.415415013002	0.428398998217	15	112
+Cre16.g675958		False		Cre16.g675958	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.186285195113	False	M04N	M04	noncore	-0.292815935416	-0.765936569153		1	1
+Cre16.g676309		False		Cre16.g676309	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.725125139052	True	M09	M09	core	0.444607715614	0.0601858597292		4	4
+Cre16.g676314	EIF3H	False		EIF3H	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.432425303419	True	M04	M04	core	0.105342888419	-0.360022011552		2	2
+Cre16.g676757	PTB8	False		PTB8	True	False	True	association_detected	Mfuzz_input	True	WT_M09	0.569562877112	True	M09	M09	core	0.281732556841	-0.959492973614	-1.28519699465	24	67
+Cre16.g677382		True	MYB	Cre16.g677382	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.1631459487	0.72896427103		2	2
+Cre16.g677950	QOR1	False		QOR1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.816656500575	0.0739740499702		1	1
+Cre16.g678551		False		Cre16.g678551	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.489756691985	True	M09	M09	core	-0.0780206120613	-0.0922782096166		6	6
+Cre16.g679950	RFC3	False		RFC3	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.270389090806	-0.583444504307		3	3
+Cre16.g680250		False		Cre16.g680250	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M03	0.230491148747	False	M03N	M03	noncore	0.385377130449	0.723798637279		1	1
+Cre16.g683350		False		Cre16.g683350	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M06	0.371147102682	False	M06N	M06	noncore	-0.0943918872943	-0.381084008979		2	2
+Cre16.g683953		True	SBP	Cre16.g683953	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.11503938308	0.175		4	4
+Cre16.g685200		False		Cre16.g685200	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M01	0.666644844473	True	M01	M01	core	-0.170060850487	0.8021716195		2	2
+Cre16.g686550		False		Cre16.g686550	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.39434908077	0.000275206262688		5	5
+Cre16.g686750	PTA3	False		PTA3	True	False	True	association_detected	Mfuzz_input	True	WT_M04	0.614808134548	True	M04	M04	core	1	0	0	42	1189
+Cre16.g686800	PTA2	False		PTA2	True	False	True	association_detected	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.989821441881	0.142314838273	0.142799666072	38	864
+Cre16.g686850	PTA4	False		PTA4	True	False	False	fails_expression_filter	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.989821441881	-0.142314838273	-0.142799666072	0	0
+Cre16.g687800		False		Cre16.g687800	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.431908833648	0.277663156233		3	3
+Cre16.g689871	TSI1	False		TSI1	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.709209833657	0.411608323342		1	1
+Cre16.g691888		False		Cre16.g691888	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.0155009538189	-0.299135014904		8	8
+Cre16.g694300		False		Cre16.g694300	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.813559080812	0.102574958094		1	1
+Cre16.g801906		False		Cre16.g801906	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.515916922222	0.346636304235		2	2
+Cre17.g697450		False		Cre17.g697450	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M04	0.365629398268	False	M04N	M04	noncore	0.0789899974448	-0.393162652554		2	2
+Cre17.g698650	GGT1	False		GGT1	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	-0.171690488624	-0.055		2	2
+Cre17.g700950	FDX5	False		FDX5	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.011999281289	-0.549111551448		3	3
+Cre17.g701700	FAB2	False		FAB2	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M05	0.278960245472	False	M05N	M05	noncore	0.818911468742	0.042237499495		2	2
+Cre17.g706900	CNG3	False		CNG3	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.395424169467	-0.403915129157		2	2
+Cre17.g707250		False		Cre17.g707250	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.21065660285	0.792479523821		2	2
+Cre17.g713674		False		Cre17.g713674	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.00813242354125	0.00988225127726		6	6
+Cre17.g714450	KUP3	False		KUP3	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.612160913327	-0.545581356165		1	1
+Cre17.g718468		False		Cre17.g718468	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.351503707906	0.175		3	3
+Cre17.g720550		False		Cre17.g720550	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.401248478082	True	M08	M08	core	-0.298074388009	0.709595760513		4	4
+Cre17.g721000	ABCA5	False		ABCA5	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.565849476664	0.593476511548		2	2
+Cre17.g722150	PKS3	False		PKS3	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M05	0.218464737326	False	M05N	M05	noncore	0.718859194983	0.394514204799		1	1
+Cre17.g725500		False		Cre17.g725500	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0912784004666	-0.814903830896		2	2
+Cre17.g727150		False		Cre17.g727150	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.0457031705771	0.81872536311		1	1
+Cre17.g728100		False		Cre17.g728100	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.150930076806	0.175		3	3
+Cre17.g729350		False		Cre17.g729350	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M09	0.813951876029	True	M09	M09	core	-0.00637500790892	-0.26197459077		5	5
+Cre17.g731200		False		Cre17.g731200	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M08	0.303134348252	False	M08N	M08	noncore	0.109060918529	0.625380820505		6	6
+Cre17.g738650		False		Cre17.g738650	False	False	True	not_an_anchor	Mfuzz_input	True	WT_M05	0.208872568833	False	M05N	M05	noncore	0.152506663001	0.276184091583		5	5
+Cre17.g739700		False		Cre17.g739700	False	False	True	not_an_anchor	MO	True			False	MO	MO	not_clustered	0.382082808227	0.725543057066		2	2
+Cre17.g802041		False		Cre17.g802041	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.253122022344	0.779954640863		2	2
+Cre18.g748497		False		Cre18.g748497	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	-0.809898113276	-0.12831619583		1	1
+Cre19.g750397		False		Cre19.g750397	False	False	True	not_an_anchor	not_in_DEG_scope	False			False	Outside	Outside	not_clustered	0.164447139005	0.578949230201		4	4

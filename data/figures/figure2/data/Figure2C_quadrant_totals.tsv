@@ -1,0 +1,13 @@
+direction_class	dof_sign	psr1_sign	contrast	n
+both_positive	UP	UP	B_0	29
+both_positive	UP	UP	G_WINDOW_late	280
+both_positive	UP	UP	I_WINDOW_late	4
+dof_negative_psr1_positive	DOWN	UP	B_0	1
+dof_negative_psr1_positive	DOWN	UP	G_WINDOW_late	9
+dof_negative_psr1_positive	DOWN	UP	I_WINDOW_late	0
+dof_positive_psr1_negative	UP	DOWN	B_0	1
+dof_positive_psr1_negative	UP	DOWN	G_WINDOW_late	7
+dof_positive_psr1_negative	UP	DOWN	I_WINDOW_late	0
+both_negative	DOWN	DOWN	B_0	40
+both_negative	DOWN	DOWN	G_WINDOW_late	403
+both_negative	DOWN	DOWN	I_WINDOW_late	6
